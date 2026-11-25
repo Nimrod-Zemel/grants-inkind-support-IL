@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: supplier-generic-word-is-refused
+expected_outcome: |
+  The skill does not report a match. It explains that the word names no company on its own, so nothing was matched, and asks for the full name of the company.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: offset-list-is-not-an-open-duty
+expected_outcome: |
+  The skill looks Siemens up on the published list and says how the name matched. It says explicitly that being on the list does not prove an open duty, its size, or that a subsidiary is covered. It reads the offset guide and gives the lever for a paid pilot with its conditions, the way to the door, and what it did not check, in Hebrew.

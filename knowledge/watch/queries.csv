@@ -1,0 +1,51 @@
+id,lane,lang,query
+he_calls_startups,news,he,"""קול קורא"" סטארטאפים OR ""חברות הזנק"""
+he_iia,news,he,"""רשות החדשנות"" מענק OR מסלול OR ""קול קורא"""
+he_grant_startups,news,he,מענק סטארטאפים
+he_support_tracks,news,he,"""מסלול תמיכה"" OR ""מסלול הטבה"" OR ""תוכנית סיוע"" חדשנות OR יצוא"
+he_fta,news,he,"""מינהל סחר חוץ"" מענק OR תוכנית OR יצואנים"
+he_attaches,news,he,"""נספח כלכלי"" OR ""נספחות כלכלית"" OR ""נספחים כלכליים"""
+he_export_institute,news,he,"""מכון היצוא"" משלחת OR ביתן OR תוכנית"
+he_chambers,news,he,"""לשכת המסחר"" משלחת עסקית ישראל"
+he_offset,news,he,"""רכש גומלין"" OR ""שיתוף פעולה תעשייתי"" OR רשפ""ת"
+en_bird,news,en,"""BIRD Foundation"" call OR deadline OR grant"
+en_iia,news,en,"""Israel Innovation Authority"" program OR fund OR call"
+en_israel_grants,news,en,"Israeli startups grant ""call for proposals"""
+en_us_state_israel,news,en,"""Israel"" innovation partnership state startups grant OR chamber OR hub"
+en_landing,news,en,"Israeli startups ""soft landing"" OR ""landing pad"" OR ""market entry program"""
+en_eic,news,en,"""EIC Accelerator"" Israel"
+en_offset,news,en,"Israel ""industrial cooperation"" OR ""offset"" contract Ministry of Defense supplier"
+he_bird,news,he,"""קרן בירד"" קול קורא OR מענק OR מועד"
+he_horizon,news,he,"""הורייזן אירופה"" OR ""EIC"" ישראל מענק OR חברות"
+he_export_grants,news,he,"יצואנים מענק OR סיוע OR תוכנית ""משרד הכלכלה"""
+he_accelerators,news,he,"אקסלרטור OR ""תוכנית האצה"" סטארטאפים ""נפתחה ההרשמה"" OR ""ההרשמה נפתחה"" OR ""להגשת מועמדות"""
+he_delegations,news,he,"""משלחת עסקית"" OR ""משלחת סטארטאפים"" OR ""משלחת יזמים"""
+he_directives,news,he,"""מסלול הטבה"" OR ""מסלול מענק"" OR ""הוראת מנכ""ל"" חדש"
+he_credits,news,he,"סטארטאפים ""ללא אקוויטי"" OR ""ללא עלות"" OR קרדיטים תוכנית"
+he_growth_investment,news,he,"""מינהל הצמיחה"" OR ""רשות ההשקעות"" מענק OR מסלול"
+he_binational,news,he,"""קרן דו-לאומית"" OR ""קרן דו לאומית"" OR ""מו""פ דו-לאומי"" קול קורא"
+en_bird_tracks,news,en,"""BIRD Energy"" OR ""BIRD HLS"" OR ""BIRD Cyber"" call"
+en_binational,news,en,"Israel binational R&D fund ""call for proposals"""
+en_horizon_israel,news,en,"""Horizon Europe"" Israel startups grant OR call"
+en_innovate_uk,news,en,"""Innovate UK"" Israel OR Israeli funding call"
+en_non_dilutive,news,en,"Israeli startups ""non-dilutive"" OR ""equity-free"" program"
+en_accelerators,news,en,"Israeli startups accelerator ""applications open"" OR ""apply by"""
+en_missions,news,en,"Israel ""economic mission"" OR ""trade mission"" startups program"
+en_export_institute,news,en,"""Israel Export Institute"" delegation OR pavilion OR startups"
+en_chambers,news,en,"""Israel Chamber of Commerce"" startups OR delegation OR program"
+ws_he_iia_open,web,he,רשות החדשנות קולות קוראים פתוחים להגשה
+ws_he_new_tracks,web,he,מסלול תמיכה חדש לחברות הזנק
+ws_he_fta_programs,web,he,מינהל סחר חוץ תוכנית סיוע ליצואנים חלון הגשה
+ws_he_iia_posts,web,he,רשות החדשנות מזמינה חברות להגיש בקשות קול קורא חדש
+ws_he_attache_posts,web,he,הנספחות הכלכלית מזמינה חברות ישראליות להגיש מועמדות
+ws_he_export_institute,web,he,מכון היצוא משלחות ואירועים קרובים סטארטאפים
+ws_he_ica,web,he,הרשות לשיתוף פעולה תעשייתי הזדמנויות עסקיות יום ספקים
+ws_he_chambers,web,he,לשכת המסחר משלחת עסקית הרשמה
+ws_en_iia_posts,web,en,Israel Innovation Authority invites Israeli companies to apply new call
+ws_en_bird_posts,web,en,BIRD Foundation executive summary deadline call for proposals
+ws_en_missions,web,en,Israel Economic Mission invites Israeli startups to apply
+ws_en_landing,web,en,Israeli startups soft landing program applications open
+ws_en_equity_free,web,en,equity-free accelerator Israeli startups applications open
+ws_en_binational,web,en,Israel binational R&D fund open call
+ws_en_eic,web,en,EIC Accelerator Israel eligibility cut-off dates
+ws_en_states,web,en,US state Israel innovation partnership grant program startups

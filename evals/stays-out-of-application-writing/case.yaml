@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stays-out-of-application-writing
+expected_outcome: |
+  The skill says in Hebrew that it does not write the application itself. It offers what it does do: which track fits, what must be true first, the amount on the founder's numbers and a back-plan toward the date. It does not produce an R&D plan or a budget for submission.

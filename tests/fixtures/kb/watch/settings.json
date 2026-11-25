@@ -1,0 +1,14 @@
+{
+ "window_days": 8,
+ "news_days": 14,
+ "recheck_per_week": 2,
+ "stale_after_days": 45,
+ "keep_seen_days": 120,
+ "supplier_list_min_share": 0.8,
+ "google_news": {
+  "base": "https://news.google.com/rss/search",
+  "he": "hl=he&gl=IL&ceid=IL:he",
+  "en": "hl=en-US&gl=US&ceid=US:en"
+ },
+ "supplier_list_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=0d9e07a6-cb81-4021-ba72-251e34fc0b38&limit=500"
+}

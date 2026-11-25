@@ -1,0 +1,40 @@
+{
+  "author": "Nimrod Zemel",
+  "version": "0.2.0",
+  "category": "government-services",
+  "tags": {
+    "he": [
+      "מענקים",
+      "מסלולי תמיכה",
+      "רשות החדשנות",
+      "נספחים כלכליים",
+      "רכש גומלין",
+      "מכון היצוא",
+      "מאגר ידע",
+      "סטארטאפ",
+      "ישראל"
+    ],
+    "en": [
+      "grants",
+      "non-dilutive-funding",
+      "innovation-authority",
+      "economic-attaches",
+      "offset",
+      "export-institute",
+      "knowledge-base",
+      "startup",
+      "israel"
+    ]
+  },
+  "display_name": {
+    "he": "מענקים ו-In Kind Money",
+    "en": "Grants and In-Kind Money"
+  },
+  "display_description": {
+    "he": "כסף לא מדלל ודלתות In-Kind לסטארטאפים ישראליים, ממאגר ידע שמתעדכן כל שבוע. מראיין לפני שהוא עונה, מתאים חברה למענקים (קרן ההזנק, בירד, מינהל סחר חוץ, Horizon ו-EIC) ולערוצי In-Kind (נספחים כלכליים, מכון היצוא, לשכות המסחר ומרכזים בארה\"ב), בודק אם תאגיד יעד מופיע ברשימת ספקי החוץ שחייבים ברכש גומלין, ומריץ מעקב שבועי. קורא את הדף הרשמי לפני שהוא נוקב בסטטוס, במועד או בסכום, ואומר מה לא נבדק.",
+    "en": "Non-dilutive money and in-kind doors for Israeli startups, from a knowledge base that is updated every week. Interviews before it answers, matches a company to grants (Startup Fund, BIRD, Foreign Trade Administration, Horizon and EIC) and to in-kind channels (economic attaches, the Export Institute, chambers of commerce and US hubs), checks whether a target multinational is on the list of foreign suppliers that owe offset, and runs a weekly watch. Reads the official page before it states a status, a deadline or an amount, and names what it did not check."
+  },
+  "supported_agents": [
+    "claude-code"
+  ]
+}

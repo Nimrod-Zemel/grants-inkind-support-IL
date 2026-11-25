@@ -1,0 +1,91 @@
+name: weekly-watch
+
+# The feed lane of the weekly watch. Once a week it fetches the news queries
+# and the published list of foreign suppliers, sorts the headlines, and opens
+# one issue with everything it collected. GitHub then emails the issue to
+# whoever watches the repository.
+#
+# It judges nothing and commits nothing. Reading the official pages and
+# updating the cards is the other lane: docs/WATCH.md. Last week's memory
+# travels as a workflow artifact.
+#
+# Turn it off: Actions tab, weekly-watch, Disable workflow.
+# Run it now:  Actions tab, weekly-watch, Run workflow.
+
+on:
+  schedule:
+    # Sunday 05:17 UTC: the start of the Israeli work week, off the top of the hour.
+    - cron: "17 5 * * 0"
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: "Language of the issue"
+        type: choice
+        options: [he, en]
+        default: he
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DIGEST_LANG: ${{ inputs.lang || 'he' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: The knowledge base is well formed
+        run: python -B skills/grants-inkind-support-il/scripts/kb.py --root knowledge lint
+      - name: Restore last week's memory
+        run: |
+          mkdir -p .watch
+          last="$(gh run list --workflow watch.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
+          if [ -n "${last}" ]; then
+            gh run download "${last}" --name watch-state --dir .watch || echo "No state artifact on run ${last}: every headline counts as new."
+          else
+            echo "First run: every headline counts as new."
+          fi
+      - name: Collect and sort
+        id: collect
+        run: python -B tools/watch_fetch.py --out .watch --state .watch/state.json --lang "${DIGEST_LANG}"
+        continue-on-error: true
+      - name: Open the weekly issue
+        run: |
+          test -f .watch/digest.md || { echo "The runner wrote no issue text."; exit 1; }
+          gh label create weekly-watch --color 0E8A16 --description "The weekly grants and in-kind watch" --force
+          gh issue create --title "$(cat .watch/title.txt)" --body-file .watch/digest.md --label weekly-watch
+      - name: Keep this week's memory
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: watch-state
+          path: .watch/state.json
+          retention-days: 90
+          if-no-files-found: error
+      - name: Keep everything that was collected
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: watch-digest
+          path: |
+            .watch/digest.json
+            .watch/digest.md
+          retention-days: 90
+      - name: Fail when no feed could be reached
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "The runner could not reach any feed. The issue says so. This run fails so that somebody looks."
+          exit 1

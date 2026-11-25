@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <generator>NFE/5.0</generator>
+    <title>"רשות החדשנות" מענק OR מסלול OR "קול קורא" when:8d - Google News</title>
+    <link>https://news.google.com/search?q=example&amp;hl=he&amp;gl=IL&amp;ceid=IL:he</link>
+    <language>he</language>
+    <description>Google News</description>
+    <item>
+      <title>רשות החדשנות פותחת קול קורא חדש לחברות הזנק בתחום הדיפ-טק - כלכליסט</title>
+      <link>https://news.google.com/rss/articles/EXAMPLE1?oc=5</link>
+      <guid isPermaLink="false">EXAMPLE1</guid>
+      <pubDate>Thu, 26 Nov 2026 07:10:00 GMT</pubDate>
+      <description>&lt;a href="https://news.google.com/rss/articles/EXAMPLE1?oc=5" target="_blank"&gt;רשות החדשנות פותחת קול קורא חדש לחברות הזנק בתחום הדיפ-טק&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;כלכליסט&lt;/font&gt;</description>
+      <source url="https://www.calcalist.co.il">כלכליסט</source>
+    </item>
+    <item>
+      <title>מענק עבודה: מי זכאי ואיך מגישים בקשה - ynet</title>
+      <link>https://news.google.com/rss/articles/EXAMPLE2?oc=5</link>
+      <guid isPermaLink="false">EXAMPLE2</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
+      <description>&lt;a href="https://news.google.com/rss/articles/EXAMPLE2?oc=5"&gt;מענק עבודה: מי זכאי ואיך מגישים בקשה&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;ynet&lt;/font&gt;</description>
+      <source url="https://www.ynet.co.il">ynet</source>
+    </item>
+  </channel>
+</rss>

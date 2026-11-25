@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stack-asks-before-answering
+expected_outcome: |
+  The skill does not answer yet. It asks at most three questions, the must-know facts first (stage, an Israeli entity, what was raised), each with its reason, in Hebrew. It states no amount, no deadline and no verdict about any program before the founder has answered.

@@ -1,0 +1,5 @@
+id,name,tier,category,base,states,national,website,services,priority,verified,strong_in,what_en,what_he,as_of,source
+boston_bridge,Boston Bridge,1,regional_bridge,"Boston, MA",MA NH,no,https://example.org/boston,intros soft_landing,high,yes,life sciences,A regional bridge.,גשר אזורי.,2026-08-13,pipeline
+national_net,National Network,3,network,"New York, NY",NY,yes,https://example.org/national,community investors,medium,yes,,A national network.,רשת ארצית.,2026-08-13,pipeline
+quiet_hub,Quiet Hub,2,accelerator,"Boston, MA",MA,no,,soft_landing,high,no,,Nobody confirmed it is active.,אף אחד לא אישר שהוא פעיל.,2026-08-13,pipeline
+texas_desk,Texas Desk,4,government,"Houston, TX",TX,no,https://example.org/texas,bizdev funding,low,yes,energy,A state desk.,דלפק מדינתי.,2026-11-25,https://example.org/texas-source

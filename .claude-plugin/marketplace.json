@@ -1,0 +1,17 @@
+{
+  "name": "venture-engineer-grants",
+  "description": "Grants and In-Kind Money, a skill by Nimrod Zemel for Israeli founders: non-dilutive money and in-kind doors, from a knowledge base that is updated every week.",
+  "owner": {
+    "name": "Nimrod Zemel",
+    "url": "https://github.com/Nimrod-Zemel"
+  },
+  "plugins": [
+    {
+      "name": "grants-inkind-support-il",
+      "source": "./",
+      "description": "Non-dilutive money and in-kind doors for Israeli startups: grants, economic attaches, US hubs, offset as a door into multinationals, and a weekly watch. Reads the official page before it states a status, a deadline or an amount.",
+      "category": "government-services",
+      "tags": ["israel", "founders", "grants", "non-dilutive", "in-kind", "offset"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+id,url,look_for_en,look_for_he
+iia_open_calls,https://innovationisrael.org.il/,"The ""open for submission"" page: new calls, new submission dates for the Startup Fund tracks","העמוד ""פתוחים להגשה"": קולות קוראים חדשים, מועדי הגשה חדשים למסלולי קרן ההזנק"
+fta_tools,https://www.gov.il/he/departments/units/foreign_trade,"A new application window for Pilots Abroad and Growth to the World, new Director General directives","פתיחת חלון הגשה לפיילוטים בחו""ל ולצמיחה לעולם, הוראות מנכ""ל חדשות"
+bird,https://www.birdf.com/,"The next executive summary date, calls of BIRD Energy, HLS and Cyber","מועד תקציר המנהלים הבא, קולות קוראים של BIRD Energy, HLS ו-Cyber"
+ica_opportunities,https://govextra.gov.il/economy/ica/home/,"New business opportunities, supplier days, updated guidelines","הזדמנויות עסקיות חדשות, ימי ספקים, עדכון הנחיות"
+ica_supplier_list,https://data.gov.il/api/3/action/datastore_search?resource_id=0d9e07a6-cb81-4021-ba72-251e34fc0b38&limit=500,The list of foreign suppliers that owe offset. Pass the records to watch-ingest in the supplier_list field,רשימת ספקי החוץ המחויבים ברכש גומלין. להעביר את הרשומות ל-watch-ingest בשדה supplier_list
+iserd,https://innovationisrael.org.il/ISERD/,"Israel's standing in Horizon Europe and the EIC Accelerator, the 2027 dates","מעמד ישראל ב-Horizon Europe וב-EIC Accelerator, מועדי 2027"
+export_institute,https://www.export.gov.il/,"Delegations, national pavilions and programs for startups","משלחות, ביתנים לאומיים ותוכניות לחברות הזנק"
+iia_startup_fund,https://innovationisrael.org.il/startupfund/,New submission dates and thresholds of the Startup Fund,מועדי הגשה חדשים וספים של קרן ההזנק
+iia_updates,https://innovationisrael.org.il/press_release/startup-fund-updates/,Announcements of changes to the Startup Fund,הודעות על שינויים בקרן ההזנק
+israel_growth,https://israelgrowth.org.il/pilot-program/,A new application window for Pilots Abroad,"פתיחת חלון הגשה לפיילוטים בחו""ל"
+chambers,https://www.chamber.org.il/foreigntrade/1094/1100/,Delegations and events of the binational chambers,משלחות ואירועים של הלשכות הדו-לאומיות
+missions_list,https://www.gov.il/he/departments/dynamiccollectors/economic-offices?skip=0,A new mission or a new attache,נספחות חדשה או נספח חדש
+us_missions,https://itrade.gov.il/usa/about/,Events and programs of the missions in the US,"אירועים ותוכניות של הנספחויות בארה""ב"
+ukri,https://www.ukri.org/opportunity/,Innovate UK calls that are open to partners from Israel,קולות קוראים של Innovate UK שפתוחים לשותפים מישראל

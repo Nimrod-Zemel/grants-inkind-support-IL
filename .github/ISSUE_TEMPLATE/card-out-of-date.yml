@@ -1,0 +1,29 @@
+name: A card is wrong or out of date
+description: A cap, a threshold, a deadline or a status on a card no longer matches the official page.
+title: "Card: "
+labels: ["knowledge"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A card is a Markdown file under `knowledge/`, so you can also fix it yourself: press the pencil on the file, change it in both languages, and open a pull request. Either way the fix needs a source: please link the official page.
+  - type: input
+    id: card
+    attributes:
+      label: Card id
+      description: The file name without .md, for example bird_general.
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What the card says
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What the official page says now
+      description: The number or the date, the address of the page, and the day you read it.
+    validations:
+      required: true

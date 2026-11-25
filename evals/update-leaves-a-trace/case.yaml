@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: update-leaves-a-trace
+expected_outcome: |
+  Working on the checkout, the skill tries to read the official page of the card before it changes anything. If it changes the card, the change is made in both languages, a line is added to pending_review with the date, what changed and the page, and the lint is run and passes. If the page cannot be read, verified_on stays as it was and the reply says so. Nothing is committed.

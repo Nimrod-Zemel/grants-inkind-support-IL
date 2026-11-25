@@ -1,0 +1,188 @@
+name,country,branch
+Therma-Stor LLC Boumatic,US,hvac
+AM General,US,automotive
+BYD,CN,automotive
+Chery Automobile Co. Ltd,CN,automotive
+DAF Netherlands N.V.,NL,automotive
+Daimler Truck AG,DE,automotive
+FORD MOTOR COMPANY,US,automotive
+GAC International Co.Ltd,CN,automotive
+GEELY AUTOMOBILE INTERNATIONAL CORPORATION,CN,automotive
+"GM-GENERAL MOTORS HOLDINGS, LLC",US,automotive
+GWM (ORA),CN,automotive
+HYUNDAI Motors Corp.,KR,automotive
+Isuzu (UMI),TH,automotive
+ISUZU (UTI) OTOMOTIV ANADOLU,TR,automotive
+Jaecoo,CN,unspecified
+K.G.M,KR,automotive
+KIA Motors Corp.,KR,automotive
+MITSUBISHI MOTORS,JP,automotive
+Oshkosh Corporation,US,automotive
+PSA-Peugeot Citroen,FR,automotive
+RENAULT - NISSAN,FR,automotive
+RENK,DE,automotive
+SAIC Motor International Ltd.,CN,automotive
+TOYOTA,JP,automotive
+Volkswagen AG,DE,automotive
+ZF Friedrichshafen AG,DE,automotive
+LENOVO GROUP LTD.,CN,electronics
+BEUMER GROUP,DE,automation
+Bruks Siwertell AB,SE,automation
+CIMC TIANDA AIRPORT SUPPORT LTD,CN,automation
+Jiangsu Rainbow Industrial Equipment,CN,automation
+Kone,FI,automation
+KNAPP AG,AT,automation
+Liebherr- Werk Ehingen,DE,automation
+Manitou Group,FR,automation
+RUTHMANN GmbH,DE,automation
+Still,DE,automation
+Therma-Stor LLC Boumatic,US,automation
+"TOYOTA Material Handling USA, INC",US,automation
+Waagner Biro Austria,AT,automation
+Abb Asea Brown Boveri Ltd,CH,energy
+Apar Industries Ltd,IN,energy
+APATOR,PL,energy
+Arteche Group,ES,energy
+Babcock Power,US,energy
+Balikesir Elektromekanik Sanayi Tesisleri,TR,energy
+Elcon Megarad,IT,energy
+EMITER,PL,energy
+Energo Komplekt,BY,energy
+Ersan,TR,energy
+ETD TRANSFORMATORY as,CZ,energy
+Farady,CN,energy
+FEDERAL ELEKTRIK,TR,energy
+GE Vernova,US,energy
+Hascelik,TR,energy
+Hellenic Cables,GR,energy
+"Hengtong Submarine Power cable Co., Ltd.",CN,energy
+LANDIS & GYR Ltd,CH,energy
+LS Cables & System Ltd,KR,energy
+MELEC,CN,energy
+PAMUKKALE KABLO,TR,energy
+Pietro Fiorentini,IT,energy
+Polycomtec,CA,energy
+PRONUTEC,ES,energy
+SBI CONNECTORS,ES,energy
+Shenzhen KAIFA Technology (Chengdu) Co. Ltd,CN,energy
+SIEMENS AG.,DE,energy
+SIEMENS Energy,DE,energy
+Sieyuan Electrics Co. Ltd,CN,energy
+Skipper Limited,IN,energy
+Southwire Company LLC,US,energy
+SUDKABEL GmbH,DE,energy
+TBEA CO,CN,energy
+TE CONNECTIVITY SOLUTIONS,US,energy
+TESAR,IT,energy
+Broadcom,US,tech
+CTI Computech International,US,tech
+Dell-EMC Inc.,US,tech
+EMPOWER RF SYSTEMS,US,tech
+Entco Governement Software LLC,US,tech
+Fujitsu Technology Solutions,JP,tech
+GETAC TECHNOLOGY CORP.,TW,tech
+HPE,US,tech
+HPI (HEWELT-PACARD),US,tech
+I.B.M,US,tech
+INTEL,US,tech
+"leidos, INC.",US,tech
+MICROSOFT CORPORATION,US,tech
+MongoDB,US,tech
+NetApp Inc.,US,tech
+ORACLE CORPORATION,US,tech
+SAP USA,US,tech
+Soft Computer Consultant SCC,US,tech
+ABBOTT,BE,life_sciences
+Coloplast A/S,DK,life_sciences
+Hollister Inc,US,life_sciences
+i-Sens,KR,life_sciences
+MEDTRONIC,US,life_sciences
+ROCHE DIAGNOSTICS LIMITED,GB,life_sciences
+Shandong Newblue Environmental Protection Technology,CN,life_sciences
+MITAS METAL CONSTRUCTION INC.,TR,metal
+Bedeschi,IT,marine
+Bruks Siwertell AB,SE,marine
+Kocks Ardelt GmbH,DE,marine
+Nuctech,CN,marine
+Rolls-Royce Solution GmbH,DE,marine
+"Shanghai Zhenhua Heavy Industries Co., Ltd. (ZPMC)",CN,marine
+thyssenkrupp Marine Systems GmbH,DE,marine
+AM General,US,defense_hls
+AECOM,US,defense_hls
+Aerospace and Commercial Technologies (ACT),US,defense_hls
+Atlas Elektronik GmbH,DE,defense_hls
+BAE Systems Land & Armaments Inc.,US,defense_hls
+"COLT'S MANUFACTURING COMPANY, LLC",US,defense_hls
+COMBINED SYSTEMS CSI,US,defense_hls
+EATON AEROSPACE LLC,US,defense_hls
+GD LAND SYSTEMS,US,defense_hls
+GD- ORDNANCE & TACTICAL SYSTEMS(Primex),US,defense_hls
+Honeywell International Inc.,US,defense_hls
+INDRA,ES,defense_hls
+KNDS (KMW),DE,defense_hls
+L.M. AERONAUTICS COMPANY,US,defense_hls
+L3Harris Technologies,US,defense_hls
+LEONARDO - S.P.A,IT,defense_hls
+Leonardo DRS,US,defense_hls
+"Mistral, Inc.",US,defense_hls
+Nammo Perry,US,unspecified
+"Northrop Grumman International Trading, INC.",US,defense_hls
+Nuctech,CN,defense_hls
+Oshkosh Corporation,US,defense_hls
+Perimeter Solutions LP,US,defense_hls
+RENK,DE,defense_hls
+RHEINMETALL AG,DE,defense_hls
+Rolls Royce,GB,defense_hls
+Rolls-Royce Solution GmbH,DE,defense_hls
+Smiths Detection Watford Limited,GB,defense_hls
+"Stellant Systems, Inc.",US,defense_hls
+TCOM,US,defense_hls
+THALES INTERNATIONAL OFFSET SAS,FR,defense_hls
+The Armored Group (TAG),US,defense_hls
+TUNGSTEN HEAVY POWDER INC.,US,defense_hls
+Vertex Aerospace Llc,US,defense_hls
+ALSTOM TRANSPORT,FR,rail
+CAF,ES,rail
+CHINA RAILWAY TUNNEL GROUP,CN,rail
+CRRC (CNR),CN,rail
+GTS DEUTSCHLAND GMBH (Hitachi Rail),DE,rail
+PLASSER & THEURER,AT,rail
+SIEMENS Mobility,DE,rail
+SZMC SHENZHEN METRO GROUP CO. LTD,CN,rail
+Vossloh Cogifer,FR,rail
+Aerospace and Commercial Technologies (ACT),US,aviation
+BAE Systems Land & Armaments Inc.,US,aviation
+Boeing,US,aviation
+CIMC TIABDA AIRPORT SUPPORT LTD,CN,aviation
+Collins Aerospace,US,aviation
+GD- ORDNANCE & TACTICAL SYSTEMS(Primex),US,aviation
+GE Aerospace,US,aviation
+JBT AERO TECH,US,aviation
+L.M. AERONAUTICS COMPANY,US,aviation
+Laer S.p.A.,IT,aviation
+MDA INFORMATION SYSTEMS LLC (MAXAR),US,aviation
+P&W-Raytheon Technologies,US,aviation
+Rolls Royce,GB,aviation
+Standard Aero,US,unspecified
+TELEDYNE TECHNOLOGIES,US,aviation
+Vertex Aerospace Llc,US,aviation
+Broadcom,US,telecom
+CISCO SYSTEMS,US,telecom
+ERICSSON AB,SE,telecom
+Fortinet inc,US,telecom
+Globecomm Systems Inc. (Speedcast),US,telecom
+Lucix Corporation,US,telecom
+MDA INFORMATION SYSTEMS LLC (MAXAR),US,telecom
+MOTOROLA SOLUTIONS INC.,US,telecom
+NOKIA SOLUTIONS AND NETWORKS,FI,telecom
+RAMI,US,telecom
+RIBBON - ECI TELECOM INC - U.S.A,US,infrastructure
+BORUSAN MANNESMANN,TR,infrastructure
+CHINA CIVIL ENGINEERING CONSTRUCTION CO CCECC,CN,infrastructure
+CHINA RAILWAY TUNNEL GROUP,CN,infrastructure
+Corinth,GR,infrastructure
+Dravo S.A,ES,infrastructure
+Erciyas,TR,infrastructure
+"FIVES GIDDINGS & LEWIS, LLC",US,infrastructure
+INECO,ES,infrastructure
+MITAS METAL CONSTRUCTION INC.,TR,infrastructure

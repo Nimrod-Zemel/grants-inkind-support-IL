@@ -1,0 +1,1319 @@
+{
+"help": "x",
+"success": true,
+"result": {
+"resource_id": "0d9e07a6-cb81-4021-ba72-251e34fc0b38",
+"records": [
+{
+"_id": 1,
+"company_name": "Therma-Stor LLC Boumatic",
+"country": "ארצות הברית",
+"branch": "אוורור, חימום, קירור",
+"pic": null
+},
+{
+"_id": 2,
+"company_name": "AM General",
+"country": "ארצות הברית",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 3,
+"company_name": "BYD",
+"country": "סין",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 4,
+"company_name": "Chery Automobile Co. Ltd",
+"country": "סין",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 5,
+"company_name": "DAF Netherlands N.V.",
+"country": "הולנד",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 6,
+"company_name": "Daimler Truck AG",
+"country": "גרמניה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 7,
+"company_name": "FORD MOTOR COMPANY",
+"country": "ארצות הברית",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 8,
+"company_name": "GAC International Co.Ltd",
+"country": "סין",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 9,
+"company_name": "GEELY AUTOMOBILE INTERNATIONAL CORPORATION",
+"country": "סין",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 10,
+"company_name": "GM-GENERAL MOTORS HOLDINGS, LLC",
+"country": "ארצות הברית",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 11,
+"company_name": "GWM (ORA)",
+"country": "סין",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 12,
+"company_name": "HYUNDAI Motors Corp.",
+"country": "דרום קוריאה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 13,
+"company_name": "Isuzu (UMI)",
+"country": "תאילנד",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 14,
+"company_name": "ISUZU (UTI) OTOMOTIV ANADOLU",
+"country": "טורקיה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 15,
+"company_name": "Jaecoo",
+"country": "סין",
+"branch": "לא צוין",
+"pic": null
+},
+{
+"_id": 16,
+"company_name": "K.G.M",
+"country": "דרום קוריאה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 17,
+"company_name": "KIA Motors Corp.",
+"country": "דרום קוריאה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 18,
+"company_name": "MITSUBISHI MOTORS",
+"country": "יפן",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 19,
+"company_name": "Oshkosh Corporation",
+"country": "ארצות הברית",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 20,
+"company_name": "PSA-Peugeot Citroen",
+"country": "צרפת",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 21,
+"company_name": "RENAULT - NISSAN",
+"country": "צרפת",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 22,
+"company_name": "RENK",
+"country": "גרמניה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 23,
+"company_name": "SAIC Motor International Ltd.",
+"country": "סין",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 24,
+"company_name": "TOYOTA",
+"country": "יפן",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 25,
+"company_name": "Volkswagen AG",
+"country": "גרמניה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 26,
+"company_name": "ZF Friedrichshafen AG",
+"country": "גרמניה",
+"branch": "אוטומוטיב",
+"pic": null
+},
+{
+"_id": 27,
+"company_name": "LENOVO GROUP LTD.",
+"country": "סין",
+"branch": "אלקטרוניקה",
+"pic": null
+},
+{
+"_id": 28,
+"company_name": "BEUMER GROUP",
+"country": "גרמניה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 29,
+"company_name": "Bruks Siwertell AB",
+"country": "שוודיה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 30,
+"company_name": "CIMC TIANDA AIRPORT SUPPORT LTD",
+"country": "סין",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 31,
+"company_name": "Jiangsu Rainbow Industrial Equipment",
+"country": "סין",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 32,
+"company_name": "Kone",
+"country": "פינלנד",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 33,
+"company_name": "KNAPP AG",
+"country": "אוסטריה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 34,
+"company_name": "Liebherr- Werk Ehingen",
+"country": "גרמניה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 35,
+"company_name": "Manitou Group",
+"country": "צרפת",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 36,
+"company_name": "RUTHMANN GmbH",
+"country": "גרמניה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 37,
+"company_name": "Still",
+"country": "גרמניה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 38,
+"company_name": "Therma-Stor LLC Boumatic",
+"country": "ארצות הברית",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 39,
+"company_name": "TOYOTA Material Handling USA, INC",
+"country": "ארצות הברית",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 40,
+"company_name": "Waagner Biro Austria",
+"country": "אוסטריה",
+"branch": "אוטומציה, רובוטיקה, הרמה, שינוע ואחסון",
+"pic": null
+},
+{
+"_id": 41,
+"company_name": "Abb Asea Brown Boveri Ltd",
+"country": "שווייץ",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 42,
+"company_name": "Apar Industries Ltd",
+"country": "הודו",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 43,
+"company_name": "APATOR",
+"country": "פולין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 44,
+"company_name": "Arteche Group",
+"country": "ספרד",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 45,
+"company_name": "Babcock Power",
+"country": "ארצות הברית",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 46,
+"company_name": "Balikesir Elektromekanik Sanayi Tesisleri",
+"country": "טורקיה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 47,
+"company_name": "Elcon Megarad",
+"country": "איטליה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 48,
+"company_name": "EMITER",
+"country": "פולין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 49,
+"company_name": "Energo Komplekt",
+"country": "בלארוס",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 50,
+"company_name": "Ersan",
+"country": "טורקיה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 51,
+"company_name": "ETD TRANSFORMATORY as",
+"country": "צ'כיה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 52,
+"company_name": "Farady",
+"country": "סין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 53,
+"company_name": "FEDERAL ELEKTRIK",
+"country": "טורקיה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 54,
+"company_name": "GE Vernova",
+"country": "ארצות הברית",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 55,
+"company_name": "Hascelik",
+"country": "טורקיה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 56,
+"company_name": "Hellenic Cables",
+"country": "יוון",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 57,
+"company_name": "Hengtong Submarine Power cable Co., Ltd.",
+"country": "סין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 58,
+"company_name": "LANDIS & GYR Ltd",
+"country": "שווייץ",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 59,
+"company_name": "LS Cables & System Ltd",
+"country": "דרום קוריאה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 60,
+"company_name": "MELEC",
+"country": "סין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 61,
+"company_name": "PAMUKKALE KABLO",
+"country": "טורקיה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 62,
+"company_name": "Pietro Fiorentini",
+"country": "איטליה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 63,
+"company_name": "Polycomtec",
+"country": "קנדה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 64,
+"company_name": "PRONUTEC",
+"country": "ספרד",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 65,
+"company_name": "SBI CONNECTORS",
+"country": "ספרד",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 66,
+"company_name": "Shenzhen KAIFA Technology (Chengdu) Co. Ltd",
+"country": "סין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 67,
+"company_name": "SIEMENS AG.",
+"country": "גרמניה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 68,
+"company_name": "SIEMENS Energy",
+"country": "גרמניה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 69,
+"company_name": "Sieyuan Electrics Co. Ltd",
+"country": "סין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 70,
+"company_name": "Skipper Limited",
+"country": "הודו",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 71,
+"company_name": "Southwire Company LLC",
+"country": "ארצות הברית",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 72,
+"company_name": "SUDKABEL GmbH",
+"country": "גרמניה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 73,
+"company_name": "TBEA CO",
+"country": "סין",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 74,
+"company_name": "TE CONNECTIVITY SOLUTIONS",
+"country": "ארצות הברית",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 75,
+"company_name": "TESAR",
+"country": "איטליה",
+"branch": "אנרגיה וחשמל",
+"pic": null
+},
+{
+"_id": 76,
+"company_name": "Broadcom",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 77,
+"company_name": "CTI Computech International",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 78,
+"company_name": "Dell-EMC Inc.",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 79,
+"company_name": "EMPOWER RF SYSTEMS",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 80,
+"company_name": "Entco Governement Software LLC",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 81,
+"company_name": "Fujitsu Technology Solutions",
+"country": "יפן",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 82,
+"company_name": "GETAC TECHNOLOGY CORP.",
+"country": "טייוואן",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 83,
+"company_name": "HPE",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 84,
+"company_name": "HPI (HEWELT-PACARD)",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 85,
+"company_name": "I.B.M",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 86,
+"company_name": "INTEL",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 87,
+"company_name": "leidos, INC.",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 88,
+"company_name": "MICROSOFT CORPORATION",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 89,
+"company_name": "MongoDB",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 90,
+"company_name": "NetApp Inc.",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 91,
+"company_name": "ORACLE CORPORATION",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 92,
+"company_name": "SAP USA",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 93,
+"company_name": "Soft Computer Consultant SCC",
+"country": "ארצות הברית",
+"branch": "טכנולוגיה: חומרה ותוכנה",
+"pic": null
+},
+{
+"_id": 95,
+"company_name": "Coloplast A/S",
+"country": "דנמרק",
+"branch": "מדעי החיים ומכשור רפואי",
+"pic": null
+},
+{
+"_id": 96,
+"company_name": "Hollister Inc",
+"country": "ארצות הברית",
+"branch": "מדעי החיים ומכשור רפואי",
+"pic": null
+},
+{
+"_id": 97,
+"company_name": "i-Sens",
+"country": "דרום קוריאה",
+"branch": "מדעי החיים ומכשור רפואי",
+"pic": null
+},
+{
+"_id": 98,
+"company_name": "MEDTRONIC",
+"country": "ארצות הברית",
+"branch": "מדעי החיים ומכשור רפואי",
+"pic": null
+},
+{
+"_id": 99,
+"company_name": "ROCHE DIAGNOSTICS LIMITED",
+"country": "בריטניה",
+"branch": "מדעי החיים ומכשור רפואי",
+"pic": null
+},
+{
+"_id": 100,
+"company_name": "Shandong Newblue Environmental Protection Technology",
+"country": "סין",
+"branch": "מדעי החיים ומכשור רפואי",
+"pic": null
+},
+{
+"_id": 101,
+"company_name": "MITAS METAL CONSTRUCTION INC.",
+"country": "טורקיה",
+"branch": "מתכת",
+"pic": null
+},
+{
+"_id": 102,
+"company_name": "Bedeschi",
+"country": "איטליה",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 103,
+"company_name": "Bruks Siwertell AB",
+"country": "שוודיה",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 104,
+"company_name": "Kocks Ardelt GmbH",
+"country": "גרמניה",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 105,
+"company_name": "Nuctech",
+"country": "סין",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 106,
+"company_name": "Rolls-Royce Solution GmbH",
+"country": "גרמניה",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 107,
+"company_name": "Shanghai Zhenhua Heavy Industries Co., Ltd. (ZPMC)",
+"country": "סין",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 108,
+"company_name": "thyssenkrupp Marine Systems GmbH",
+"country": "גרמניה",
+"branch": "ציוד ימי ונמלים",
+"pic": null
+},
+{
+"_id": 109,
+"company_name": "AM General",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 110,
+"company_name": "AECOM",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 111,
+"company_name": "Aerospace and Commercial Technologies (ACT)",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 112,
+"company_name": "Atlas Elektronik GmbH",
+"country": "גרמניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 113,
+"company_name": "BAE Systems Land & Armaments Inc.",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 114,
+"company_name": "COLT'S MANUFACTURING COMPANY, LLC",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 115,
+"company_name": "COMBINED SYSTEMS CSI",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 116,
+"company_name": "EATON AEROSPACE LLC",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 117,
+"company_name": "GD LAND SYSTEMS",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 118,
+"company_name": "GD- ORDNANCE & TACTICAL SYSTEMS(Primex)",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 119,
+"company_name": "Honeywell International Inc.",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 120,
+"company_name": "INDRA",
+"country": "ספרד",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 121,
+"company_name": "KNDS (KMW)",
+"country": "גרמניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 122,
+"company_name": "L.M. AERONAUTICS COMPANY",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 123,
+"company_name": "L3Harris Technologies",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 124,
+"company_name": "LEONARDO - S.P.A",
+"country": "איטליה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 125,
+"company_name": "Leonardo DRS",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 126,
+"company_name": "Mistral, Inc.",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 127,
+"company_name": "Nammo Perry",
+"country": "ארצות הברית",
+"branch": "לא צוין",
+"pic": null
+},
+{
+"_id": 128,
+"company_name": "Northrop Grumman International Trading, INC.",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 129,
+"company_name": "Nuctech",
+"country": "סין",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 130,
+"company_name": "Oshkosh Corporation",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 131,
+"company_name": "Perimeter Solutions LP",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 132,
+"company_name": "RENK",
+"country": "גרמניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 133,
+"company_name": "RHEINMETALL AG",
+"country": "גרמניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 134,
+"company_name": "Rolls Royce",
+"country": "בריטניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 135,
+"company_name": "Rolls-Royce Solution GmbH",
+"country": "גרמניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 136,
+"company_name": "Smiths Detection Watford Limited",
+"country": "בריטניה",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 137,
+"company_name": "Stellant Systems, Inc.",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 138,
+"company_name": "TCOM",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 139,
+"company_name": "THALES INTERNATIONAL OFFSET SAS",
+"country": "צרפת",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 140,
+"company_name": "The Armored Group (TAG)",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 141,
+"company_name": "TUNGSTEN HEAVY POWDER INC.",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 142,
+"company_name": "Vertex Aerospace Llc",
+"country": "ארצות הברית",
+"branch": "ציוד צבאי ו-HLS",
+"pic": null
+},
+{
+"_id": 143,
+"company_name": "ALSTOM TRANSPORT",
+"country": "צרפת",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 144,
+"company_name": "CAF",
+"country": "ספרד",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 145,
+"company_name": "CHINA RAILWAY TUNNEL GROUP",
+"country": "סין",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 146,
+"company_name": "CRRC (CNR)",
+"country": "סין",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 147,
+"company_name": "GTS DEUTSCHLAND GMBH (Hitachi Rail)",
+"country": "גרמניה",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 148,
+"company_name": "PLASSER & THEURER",
+"country": "אוסטריה",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 149,
+"company_name": "SIEMENS Mobility",
+"country": "גרמניה",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 150,
+"company_name": "SZMC SHENZHEN METRO GROUP CO. LTD",
+"country": "סין",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 151,
+"company_name": "Vossloh Cogifer",
+"country": "צרפת",
+"branch": "רכבות",
+"pic": null
+},
+{
+"_id": 152,
+"company_name": "Aerospace and Commercial Technologies (ACT)",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 153,
+"company_name": "BAE Systems Land & Armaments Inc.",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 154,
+"company_name": "Boeing",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 155,
+"company_name": "CIMC TIABDA AIRPORT SUPPORT LTD",
+"country": "סין",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 156,
+"company_name": "Collins Aerospace",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 157,
+"company_name": "GD- ORDNANCE & TACTICAL SYSTEMS(Primex)",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 158,
+"company_name": "GE Aerospace",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 159,
+"company_name": "JBT AERO TECH",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 160,
+"company_name": "L.M. AERONAUTICS COMPANY",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 161,
+"company_name": "Laer S.p.A.",
+"country": "איטליה",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 162,
+"company_name": "MDA INFORMATION SYSTEMS LLC (MAXAR)",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 163,
+"company_name": "P&W-Raytheon Technologies",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 164,
+"company_name": "Rolls Royce",
+"country": "בריטניה",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 165,
+"company_name": "Standard Aero",
+"country": "ארצות הברית",
+"branch": "לא צוין",
+"pic": null
+},
+{
+"_id": 166,
+"company_name": "TELEDYNE TECHNOLOGIES",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 167,
+"company_name": "Vertex Aerospace Llc",
+"country": "ארצות הברית",
+"branch": "תעופה",
+"pic": null
+},
+{
+"_id": 168,
+"company_name": "Broadcom",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 169,
+"company_name": "CISCO SYSTEMS",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 170,
+"company_name": "ERICSSON AB",
+"country": "שוודיה",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 171,
+"company_name": "Fortinet inc",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 172,
+"company_name": "Globecomm Systems Inc. (Speedcast)",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 173,
+"company_name": "Lucix Corporation",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 174,
+"company_name": "MDA INFORMATION SYSTEMS LLC (MAXAR)",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 175,
+"company_name": "MOTOROLA SOLUTIONS INC.",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 176,
+"company_name": "NOKIA SOLUTIONS AND NETWORKS",
+"country": "פינלנד",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 177,
+"company_name": "RAMI",
+"country": "ארצות הברית",
+"branch": "תקשורת",
+"pic": null
+},
+{
+"_id": 178,
+"company_name": "RIBBON - ECI TELECOM INC - U.S.A",
+"country": "ארצות הברית",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 179,
+"company_name": "BORUSAN MANNESMANN",
+"country": "טורקיה",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 180,
+"company_name": "CHINA CIVIL ENGINEERING CONSTRUCTION CO CCECC",
+"country": "סין",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 181,
+"company_name": "CHINA RAILWAY TUNNEL GROUP",
+"country": "סין",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 182,
+"company_name": "Corinth",
+"country": "יוון",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 183,
+"company_name": "Dravo S.A",
+"country": "ספרד",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 184,
+"company_name": "Erciyas",
+"country": "טורקיה",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 185,
+"company_name": "FIVES GIDDINGS & LEWIS, LLC",
+"country": "ארצות הברית",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 186,
+"company_name": "INECO",
+"country": "ספרד",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 187,
+"company_name": "MITAS METAL CONSTRUCTION INC.",
+"country": "טורקיה",
+"branch": "תשתיות ובינוי",
+"pic": null
+},
+{
+"_id": 999,
+"company_name": "Brand New Supplier GmbH",
+"country": "גרמניה",
+"branch": null,
+"pic": null
+}
+],
+"total": 187
+}
+}

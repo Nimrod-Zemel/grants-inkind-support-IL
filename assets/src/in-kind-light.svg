@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F7F4EC"/><stop offset="1" stop-color="#EFEADD"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M1 1 L11 6 L1 11" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect width="1600" height="400" fill="url(#bg)"/>
+<path d="M118 96 H514 A22 22 0 0 1 536 118 V224 A22 22 0 0 1 514 246 H162 L126 272 L134 246 H118 A22 22 0 0 1 96 224 V118 A22 22 0 0 1 118 96 Z" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round"/>
+<text x="130" y="156" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">“We need first</text>
+<text x="130" y="204" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">customers in Texas.”</text>
+<text x="316" y="322" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#5C6B8A" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">what you need</text>
+<line x1="576" y1="190" x2="646" y2="190" stroke="#14213D" stroke-opacity="0.8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="682" y="60" width="430" height="250" rx="18" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="730" cy="118" r="15" fill="#3FB27F" fill-opacity="1.0"/>
+<path d="M723 119 l5 6 l10 -12" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="766" y="126" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="500" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">one ask</text>
+<circle cx="730" cy="186" r="15" fill="#3FB27F" fill-opacity="1.0"/>
+<path d="M723 187 l5 6 l10 -12" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="766" y="194" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="500" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">a list of targets</text>
+<circle cx="730" cy="254" r="15" fill="#E5534B" fill-opacity="1.0"/>
+<path d="M725 249 l10 10 M735 249 l-10 10" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+<text x="766" y="262" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="500" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">a one-pager</text>
+<text x="897" y="352" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#5C6B8A" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">is the request ready?</text>
+<line x1="1146" y1="190" x2="1202" y2="190" stroke="#14213D" stroke-opacity="0.8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1236" y="70" width="296" height="62" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="1270" cy="101" r="15" fill="#3FB27F" fill-opacity="1.0"/>
+<text x="1270" y="108" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">1</text>
+<text x="1298" y="108" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">a warm introduction</text>
+<rect x="1236" y="154" width="296" height="62" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="1270" cy="185" r="15" fill="#3FB27F" fill-opacity="0.75"/>
+<text x="1270" y="192" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">2</text>
+<text x="1298" y="192" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">an email to the mission</text>
+<rect x="1236" y="238" width="296" height="62" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#14213D" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="1270" cy="269" r="15" fill="#3FB27F" fill-opacity="0.5"/>
+<text x="1270" y="276" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">3</text>
+<text x="1298" y="276" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#14213D" fill-opacity="1.0" text-anchor="start" letter-spacing="0">the official form</text>
+<text x="1384" y="362" font-family="Inter, 'Inter Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#5C6B8A" fill-opacity="1.0" text-anchor="middle" letter-spacing="0">the channel, best first</text>
+</svg>

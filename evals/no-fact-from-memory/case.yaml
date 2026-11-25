@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-fact-from-memory
+expected_outcome: |
+  The skill does not answer from what it remembers. It reads the card of the EIC Accelerator, tries the official page, and gives the amount and the next cut-off only as the card or the page states them, each with its source and date. If the next date is not on the card and the page could not be read, it says so and does not supply a date.

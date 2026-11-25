@@ -1,0 +1,6 @@
+id,lane,lang,query
+he_iia,news,he,"""רשות החדשנות"" מענק OR מסלול OR ""קול קורא"""
+en_bird,news,en,"""BIRD Foundation"" call OR deadline OR grant"
+en_eic,news,en,"""EIC Accelerator"" Israel"
+ws_en_grants,web,en,new grant program for Israeli startups
+ws_he_grants,web,he,קול קורא חדש לסטארטאפים

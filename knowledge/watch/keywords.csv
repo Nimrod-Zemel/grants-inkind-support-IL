@@ -1,0 +1,211 @@
+group,tag,lang,phrase
+cash,grant,he,מענק
+cash,grant,en,grant
+cash,grant,en,grants
+cash,call_for_proposals,he,קול קורא
+cash,call_for_proposals,he,קולות קוראים
+cash,call_for_proposals,en,call for proposals
+cash,call_for_proposals,en,call for applications
+cash,call_for_proposals,en,open call
+cash,support_track,he,מסלול תמיכה
+cash,support_track,he,מסלול הטבה
+cash,support_track,he,מסלול סיוע
+cash,support_track,he,מסלול מענק
+cash,support_track,he,מסלול מהיר
+cash,support_track,en,support track
+cash,support_track,en,incentive program
+cash,support_track,en,funding track
+cash,support_track,en,fast track
+cash,assistance_program,he,תוכנית סיוע
+cash,assistance_program,he,תכנית סיוע
+cash,assistance_program,he,כלי סיוע
+cash,assistance_program,he,קרן סיוע
+cash,assistance_program,he,"הוראת מנכ""ל"
+cash,assistance_program,he,הוראת מנכ״ל
+cash,assistance_program,en,assistance program
+cash,assistance_program,en,support program
+cash,non_dilutive,he,מימון לא מדלל
+cash,non_dilutive,he,לא מדלל
+cash,non_dilutive,he,ללא אקוויטי
+cash,non_dilutive,he,בלי אקוויטי
+cash,non_dilutive,en,non-dilutive
+cash,non_dilutive,en,non dilutive
+cash,non_dilutive,en,equity-free
+cash,non_dilutive,en,zero-equity
+cash,non_dilutive,en,no equity
+cash,rebate,he,החזר הוצאות
+cash,rebate,he,השתתפות בהוצאות
+cash,rebate,he,השתתפות במימון
+cash,rebate,he,תמריץ
+cash,rebate,he,תמריצים
+cash,rebate,en,rebate
+cash,rebate,en,reimbursement
+cash,rebate,en,cash rebate
+cash,rebate,en,incentive
+cash,rebate,en,incentives
+cash,rebate,en,tax credit
+cash,startup_fund,he,קרן ההזנק
+cash,startup_fund,he,קרן הזנק
+cash,startup_fund,he,מסלול תנופה
+cash,startup_fund,he,"קרן המו""פ"
+cash,startup_fund,he,קרן המו״פ
+cash,startup_fund,he,"קרן מופ""ת"
+cash,startup_fund,he,חממות טכנולוגיות
+cash,startup_fund,en,startup fund
+cash,startup_fund,en,tnufa
+cash,startup_fund,en,r&d fund
+cash,startup_fund,en,matching grant
+cash,startup_fund,en,matching fund
+cash,binational,he,קרן בירד
+cash,binational,he,קרן דו-לאומית
+cash,binational,he,קרן דו לאומית
+cash,binational,he,"מו""פ דו-לאומי"
+cash,binational,he,קרן bird
+cash,binational,en,bird foundation
+cash,binational,en,bird energy
+cash,binational,en,binational
+cash,binational,en,bilateral program
+cash,binational,en,joint r&d
+cash,eu_funding,he,הורייזן אירופה
+cash,eu_funding,he,הורייזן
+cash,eu_funding,he,האיחוד האירופי מענק
+cash,eu_funding,en,horizon europe
+cash,eu_funding,en,eic accelerator
+cash,eu_funding,en,eurostars
+cash,eu_funding,en,eureka
+cash,pilot_program,he,"פיילוטים בחו""ל"
+cash,pilot_program,he,פיילוטים בחו״ל
+cash,pilot_program,he,תוכנית פיילוטים
+cash,pilot_program,he,תכנית פיילוטים
+cash,pilot_program,he,פריצה לשווקים
+cash,pilot_program,he,צמיחה לעולם
+cash,pilot_program,he,מסלול פיילוטים
+cash,pilot_program,he,פיילוטים בינלאומיים
+cash,pilot_program,en,pilot program
+cash,pilot_program,en,pilot funding
+cash,pilot_program,en,proof of concept funding
+cash,pilot_program,en,pilot accelerator
+cash,pilot_program,en,technology pilot
+in_kind,attache,he,נספח כלכלי
+in_kind,attache,he,נספחת כלכלית
+in_kind,attache,he,נספחות כלכלית
+in_kind,attache,he,נספחים כלכליים
+in_kind,attache,he,מינהל סחר חוץ
+in_kind,attache,he,נספח מסחרי
+in_kind,attache,en,economic attache
+in_kind,attache,en,trade attache
+in_kind,attache,en,economic mission
+in_kind,attache,en,trade mission
+in_kind,attache,en,foreign trade administration
+in_kind,export_institute,he,מכון היצוא
+in_kind,export_institute,he,מכון הייצוא
+in_kind,export_institute,he,ביתן לאומי
+in_kind,export_institute,he,ביתן ישראלי
+in_kind,export_institute,en,export institute
+in_kind,export_institute,en,national pavilion
+in_kind,export_institute,en,israeli pavilion
+in_kind,delegation,he,משלחת עסקית
+in_kind,delegation,he,משלחת יזמים
+in_kind,delegation,he,משלחת סטארטאפים
+in_kind,delegation,en,business delegation
+in_kind,delegation,en,trade delegation
+in_kind,delegation,en,startup delegation
+in_kind,chamber,he,לשכת המסחר
+in_kind,chamber,he,לשכות המסחר
+in_kind,chamber,he,לשכה דו-לאומית
+in_kind,chamber,he,לשכת מסחר
+in_kind,chamber,en,chamber of commerce
+in_kind,chamber,en,binational chamber
+in_kind,landing,he,נחיתה רכה
+in_kind,landing,he,מרכז חדשנות
+in_kind,landing,he,האב חדשנות
+in_kind,landing,he,"מטה בארה""ב"
+in_kind,landing,he,מטה בארה״ב
+in_kind,landing,he,שותפות חדשנות
+in_kind,landing,en,soft landing
+in_kind,landing,en,landing pad
+in_kind,landing,en,innovation hub
+in_kind,landing,en,market entry program
+in_kind,landing,en,us headquarters
+in_kind,landing,en,u.s. headquarters
+in_kind,landing,en,innovation partnership
+in_kind,credits,he,קרדיטים
+in_kind,credits,he,הטבות לסטארטאפים
+in_kind,credits,he,ליווי ללא עלות
+in_kind,credits,he,ללא עלות לסטארטאפים
+in_kind,credits,he,מסלול שוברים
+in_kind,credits,he,שוברים לאימון
+in_kind,credits,he,שוברים לשימוש
+in_kind,credits,he,"שוברי מו""פ"
+in_kind,credits,he,זיכויי ענן
+in_kind,credits,en,cloud credits
+in_kind,credits,en,startup credits
+in_kind,credits,en,free for startups
+in_kind,credits,en,perks for startups
+in_kind,credits,en,voucher
+in_kind,credits,en,vouchers
+in_kind,credits,en,compute credits
+in_kind,accelerator_free,he,אקסלרטור ללא אקוויטי
+in_kind,accelerator_free,he,תוכנית האצה ללא אקוויטי
+in_kind,accelerator_free,en,zero-equity accelerator
+in_kind,accelerator_free,en,equity-free accelerator
+in_kind,accelerator,he,אקסלרטור
+in_kind,accelerator,he,תוכנית האצה
+in_kind,accelerator,he,תכנית האצה
+in_kind,accelerator,en,accelerator
+in_kind,accelerator,en,accelerators
+in_kind,accelerator,en,acceleration program
+access,offset,he,רכש גומלין
+access,offset,he,שיתוף פעולה תעשייתי
+access,offset,he,"רשפ""ת"
+access,offset,he,רשפ״ת
+access,offset,he,ספק חוץ
+access,offset,he,ספקי חוץ
+access,offset,en,offset obligation
+access,offset,en,industrial cooperation
+access,offset,en,industrial participation
+access,offset,en,offset agreement
+access,supplier_day,he,יום ספקים
+access,supplier_day,he,כנס ספקים
+access,supplier_day,he,הזדמנויות עסקיות
+access,supplier_day,en,supplier day
+access,supplier_day,en,industry day
+access,gov_tender_win,he,זכתה במכרז
+access,gov_tender_win,he,זכה במכרז
+access,gov_tender_win,he,מכרז ממשלתי
+access,gov_tender_win,he,חתם על הסכם עם משרד הביטחון
+access,gov_tender_win,en,wins israeli tender
+access,gov_tender_win,en,israel ministry of defense contract
+access,gov_tender_win,en,awarded contract israel
+deadline,deadline,he,מועד אחרון
+deadline,deadline,he,מועד הגשה
+deadline,deadline,he,הגשת בקשות
+deadline,deadline,he,נפתח להגשה
+deadline,deadline,he,נפתחה להגשה
+deadline,deadline,he,פתוח להגשה
+deadline,deadline,he,הוארך
+deadline,deadline,he,עד לתאריך
+deadline,deadline,he,מועדי הגשה
+deadline,deadline,he,תאריכי הגשה
+deadline,deadline,en,deadline
+deadline,deadline,en,due date
+deadline,deadline,en,applications open
+deadline,deadline,en,now open
+deadline,deadline,en,extended
+deadline,deadline,en,submission
+audience,audience,he,סטארטאפ
+audience,audience,he,סטארט-אפ
+audience,audience,he,חברת הזנק
+audience,audience,he,חברות הזנק
+audience,audience,he,יזמים
+audience,audience,he,יצואנים
+audience,audience,he,הייטק
+audience,audience,he,דיפ-טק
+audience,audience,he,דיפטק
+audience,audience,en,startup
+audience,audience,en,startups
+audience,audience,en,founders
+audience,audience,en,exporters
+audience,audience,en,deep tech
+audience,audience,en,deeptech
+audience,audience,en,israeli companies

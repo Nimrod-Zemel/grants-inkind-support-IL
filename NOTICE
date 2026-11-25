@@ -1,0 +1,36 @@
+Grants and In-Kind Money (grants-inkind-support-il)
+Copyright 2026 Nimrod Zemel
+
+Licensed under the Apache License, Version 2.0. The full terms travel with
+this notice: LICENSE in the repository, LICENSE.txt inside the skill package.
+
+Where the content comes from:
+
+  The grants table, the guide to working with economic attaches and the list
+  of US hubs come from working documents of Dan Launchpad, Tel Aviv
+  University's venture enhancement program. They are written here as cards
+  and lists in the knowledge folder. The originals are not included.
+
+  The list of foreign suppliers that owe industrial cooperation in Israel is
+  published by the Industrial Cooperation Authority, Ministry of Economy and
+  Industry, as an open dataset on the government data portal. The note next
+  to the copy, knowledge/offset/README.md, states its publication and
+  retrieval dates.
+
+  The offset rules are read from the Authority's Guidelines for Foreign
+  Suppliers, 2026. Every card in the knowledge folder names its sources and
+  the day each was read.
+
+This work contains material adapted from another open-source project:
+
+  founder-skills (lool-ventures/founder-skills on GitHub)
+  Copyright 2026 lool ventures. Licensed under the Apache License, Version 2.0.
+  The page structure of README.md in the source repository is adapted from
+  the README of founder-skills and was rewritten for this skill. The README
+  is not part of the skill package.
+
+The picture generator, the format checks and the layout of the behavior
+evals were carried over from american-business-playbook, by the same author.
+
+The record of every source, with its commit and the full text of its
+license, is THIRD_PARTY_NOTICES.md in the source repository.
