@@ -377,10 +377,8 @@ More: [CONTRIBUTING.md](CONTRIBUTING.md), [docs/ARCHITECTURE.md](docs/ARCHITECTU
 
 Each credit is for what actually came from where. Adapted material, with commits and license texts, is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Ideas are in [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
 
-- **[lool ventures](https://github.com/lool-ventures/founder-skills), founder-skills** (Apache-2.0). The page structure of this README is adapted from theirs.
 - **[Skills IL](https://github.com/skills-il)** (MIT). The Hebrew companion file, the `metadata.json` layout, and the validator rules that the tests write again in Python.
 - **[Anthropic](https://github.com/anthropics/skills), skill-creator** (Apache-2.0). The layout of the package and of the eval cases.
-- **[Garry Tan](https://github.com/garrytan/gstack), gstack** (MIT). The format of the third-party notices.
 - **[Cisco AI Defense](https://github.com/cisco-ai-defense/skill-scanner), skill-scanner** (Apache-2.0). Scanned the skill before release. The result is in [SECURITY.md](SECURITY.md). It is not bundled.
 - **[Dan Launchpad](https://www.danlaunchpad.co.il/)**, Tel Aviv University. The grants table, the guide to economic attaches and the list of US bodies that the knowledge base started from.
 - **The Industrial Cooperation Authority**, Ministry of Economy and Industry. The open dataset of foreign suppliers.
@@ -554,10 +552,8 @@ Each credit is for what actually came from where. Adapted material, with commits
 
 כל קרדיט הוא על מה שבאמת הגיע מהמקור. חומר שעובד, עם commit וטקסט רישיון, נמצא ב-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). רעיונות נמצאים ב-[ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
 
-- **[lool ventures](https://github.com/lool-ventures/founder-skills), founder-skills**: מבנה הדף הזה עובד מה-README שלהם.
 - **[Skills IL](https://github.com/skills-il)**: קובץ ההוראות בעברית, מבנה `metadata.json`, וכללי הולידציה שהבדיקות כותבות מחדש.
 - **[Anthropic](https://github.com/anthropics/skills), skill-creator**: מבנה החבילה ומבנה מקרי הבדיקה.
-- **[Garry Tan](https://github.com/garrytan/gstack), gstack**: פורמט קובץ הקרדיטים.
 - **[Cisco AI Defense](https://github.com/cisco-ai-defense/skill-scanner)**: הסורק שבדק את הסקיל לפני הפרסום. התוצאה ב-[SECURITY.md](SECURITY.md).
 - **[Dan Launchpad](https://www.danlaunchpad.co.il/)**, אוניברסיטת תל אביב: טבלת המענקים, מדריך הנספחים הכלכליים ורשימת הגופים בארה"ב שמהם המאגר התחיל.
 - **הרשות לשיתוף פעולה תעשייתי**, משרד הכלכלה והתעשייה: המאגר הפתוח של ספקי החוץ.
