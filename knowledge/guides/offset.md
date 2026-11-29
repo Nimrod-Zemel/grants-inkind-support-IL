@@ -104,6 +104,17 @@ Quoted from a report. Not part of the numbers above until the guidelines themsel
 
 - 2026-07-07 (secondary): The Industrial Cooperation Authority and the Accountant General presented a new incentives model: a foreign supplier can reduce its duty in return for action on four axes: technology transfer and R&D, investment in venture capital and private equity funds, direct investment and setting up activity in Israel, and strategic local procurement that opens export markets. The reduction rates, the thresholds and the start date were not in the report. [Source](https://finance.walla.co.il/item/3851646)
 
+## From the author: how the door really works
+
+From Nimrod Zemel's years at the Industrial Cooperation Authority. As he stated it, November 2026. Not part of the guidelines.
+
+- "Obligated" misleads. The duty is owed to the State, not to you. The supplier chooses which Israeli company it works with and how it implements, can change its plan along the way, and buys only what makes economic sense to it. Never add an uplift to your price because they "have to buy": it burns the bridge
+- The lever is stronger at two moments: when the supplier is under enforcement (a warning, a hearing), and when it files an implementation plan to get a contract approved. At other times it is weaker
+- The new incentives model reduces the duty itself. In the past a deal could earn a multiplier, 1.5 or 2 dollars of credit for each dollar. The calculator is due on the Ministry of Economy site; until it is published there is only the presentation from the Authority's webinar
+- What a founder gains, free: the Authority's newsletter, delegations and supplier days, the challenges the Authority distills from the multinationals, and intros to their offset managers, their Israeli country managers and people in their business units. The Authority's business development desk makes these intros
+- People at the Authority, as of November 2026: Yazid Sheikh Yousef, head of the Authority. Hovav R., business development: connects Israeli companies and startups with foreign suppliers and scouts the multinationals. Gil Ephraim, head of the Israeli buyers desk. Gilad Poldash, head of the foreign suppliers desk: control, the yearly report and enforcement
+- It is a door, not a deal. These are enterprises, and they are risk averse: they do not adopt an early stage startup with no traction and no standards. Offset opens the door; the product, the references and the certifications still have to carry the meeting
+
 ## Who can help
 
 Nimrod Zemel, the author of this skill. Formerly Director of Global Business Development at the Industrial Cooperation Authority, and an adviser to companies and importers on offset. When the target company is on the list and the deal is not a simple purchase of goods.
@@ -203,6 +214,17 @@ An unofficial English translation published by the Authority. Where they differ,
 מצוטט מדיווח. לא חלק מהמספרים שלמעלה עד שההנחיות עצמן נקראות.
 
 - 2026-07-07 (secondary): הרשות לשיתוף פעולה תעשייתי והחשבת הכללית הציגו מודל תמריצים חדש: ספק חוץ יכול להפחית את החובה בתמורה לפעולה בארבעה צירים: העברת טכנולוגיה ומו"פ, השקעה בקרנות הון סיכון ופרייבט אקוויטי, השקעה ישירה והקמת פעילות בישראל, ורכש מקומי אסטרטגי שפותח שוקי יצוא. שיעורי ההפחתה, הספים ומועד התחילה לא הופיעו בדיווח. [מקור](https://finance.walla.co.il/item/3851646)
+
+## מהמחבר: איך הדלת עובדת באמת
+
+מהשנים של נמרוד זמל ברשות לשיתוף פעולה תעשייתי, כפי שמסר בנובמבר 2026. לא חלק מההנחיות.
+
+- המילה "מחויב" מטעה. החובה היא כלפי המדינה, לא כלפיך. ספק החוץ בוחר עם איזו חברה ישראלית לעבוד ואיך לממש, יכול לשנות את התוכנית בדרך, וקונה רק מה שכדאי לו כלכלית. אסור להעמיס uplift על המחיר כי "הם חייבים לקנות": זה שורף את הגשר
+- המנוף חזק יותר בשני רגעים: כשהספק באכיפה (התראה, שימוע), וכשהוא מגיש תוכנית מימוש כדי לקבל אישור התקשרות. בשאר הזמן הוא חלש יותר
+- מודל התמריצים החדש מקטין את המחויבות עצמה. בעבר עסקה יכלה לקבל מכפיל, דולר וחצי או שניים הכרה על כל דולר. המחשבון אמור להתפרסם באתר משרד הכלכלה, ועד אז יש רק המצגת מהוובינר של הרשות
+- מה היזם מרוויח, בחינם: הניוזלטר של הרשות, משלחות וימי ספקים, האתגרים שהרשות מזקקת מתוך התאגידים, ואינטרו למנהלי רכש הגומלין שלהם, ל-Israeli country managers ולאנשים ביחידות העסקיות. את האינטרו עושה תחום הפיתוח העסקי ברשות
+- אנשי הקשר ברשות, נכון לנובמבר 2026: יזיד שייח' יוסף, ראש הרשות. חובב ר', פיתוח עסקי: מחבר בין חברות ישראליות וסטארטאפים לספקי חוץ ועושה סקאוטינג לתאגידים. גיל אפרים, מנהל תחום גופים מזמינים. גלעד פולדש, מנהל תחום ספקי חוץ: הבקרה, הדיווח השנתי והאכיפה
+- זו דלת, לא עסקה. אלה תאגידי ענק, והם שונאי סיכון: הם לא מאמצים סטארטאפ בשלב מוקדם בלי traction ובלי סטנדרטיזציה. רכש הגומלין פותח את הדלת, והמוצר, הלקוחות וההסמכות עדיין צריכים לשאת את הפגישה
 
 ## מי יכול לעזור
 
