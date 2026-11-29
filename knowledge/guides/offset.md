@@ -108,6 +108,7 @@ Quoted from a report. Not part of the numbers above until the guidelines themsel
 
 From Nimrod Zemel's years at the Industrial Cooperation Authority. As he stated it, November 2026. Not part of the guidelines.
 
+- How the rate is set, in practice. Defense: a defense buyer (the IDF, the Ministry of Defense procurement directorate) buying defense goods, such as a missile or a bomb: 50 percent. The same buyer buying civil goods, such as a civil truck, an ambulance or a car: 35 percent. Civil: between 18 and 35 percent, set by the supplier's country. A supplier from a GPA country (Europe, Japan, South Korea and the like) buying in for a civil buyer, vehicles for example, whether bought or leased: 18 percent. A supplier from a country outside the GPA, China for example: 35 percent
 - "Obligated" misleads. The duty is owed to the State, not to you. The supplier chooses which Israeli company it works with and how it implements, can change its plan along the way, and buys only what makes economic sense to it. Never add an uplift to your price because they "have to buy": it burns the bridge
 - The lever is stronger at two moments: when the supplier is under enforcement (a warning, a hearing), and when it files an implementation plan to get a contract approved. At other times it is weaker
 - The new incentives model reduces the duty itself. In the past a deal could earn a multiplier, 1.5 or 2 dollars of credit for each dollar. The calculator is due on the Ministry of Economy site; until it is published there is only the presentation from the Authority's webinar
@@ -219,6 +220,7 @@ An unofficial English translation published by the Authority. Where they differ,
 
 מהשנים של נמרוד זמל ברשות לשיתוף פעולה תעשייתי, כפי שמסר בנובמבר 2026. לא חלק מההנחיות.
 
+- איך נקבע השיעור, בפועל. ביטחוני: גוף מזמין ביטחוני (צה"ל, מנה"ר) שקונה טובין ביטחוני, כמו טיל או פצצה: 50%. אותו גוף שקונה טובין אזרחי, כמו משאית אזרחית, אמבולנס או רכב: 35%. אזרחי: בין 18% ל-35%, לפי המדינה של הספק. ספק ממדינה החתומה על ה-GPA (אירופה, יפן, דרום קוריאה וכדומה) מול גוף מזמין אזרחי, לדוגמה ברכבים, בקנייה או בליסינג: 18%. ספק ממדינה שאינה ב-GPA, לדוגמה סין: 35%
 - המילה "מחויב" מטעה. החובה היא כלפי המדינה, לא כלפיך. ספק החוץ בוחר עם איזו חברה ישראלית לעבוד ואיך לממש, יכול לשנות את התוכנית בדרך, וקונה רק מה שכדאי לו כלכלית. אסור להעמיס uplift על המחיר כי "הם חייבים לקנות": זה שורף את הגשר
 - המנוף חזק יותר בשני רגעים: כשהספק באכיפה (התראה, שימוע), וכשהוא מגיש תוכנית מימוש כדי לקבל אישור התקשרות. בשאר הזמן הוא חלש יותר
 - מודל התמריצים החדש מקטין את המחויבות עצמה. בעבר עסקה יכלה לקבל מכפיל, דולר וחצי או שניים הכרה על כל דולר. המחשבון אמור להתפרסם באתר משרד הכלכלה, ועד אז יש רק המצגת מהוובינר של הרשות
