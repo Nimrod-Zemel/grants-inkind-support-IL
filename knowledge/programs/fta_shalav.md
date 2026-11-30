@@ -17,7 +17,7 @@ percent: 50
 cap: 300000
 confidence: maintainer
 verified_on: 2025-07-10
-pending_review: []
+pending_review: ["2026-11-30: the gov.il page on file answered page not found. Status stays unverified, and the line under When says so. Read at https://www.gov.il/he/pages/international-marketing-gateway"]
 aliases: ["של\"ב", "של״ב", "שער לשיווק בינלאומי"]
 sources:
   - {"url": "https://www.gov.il/he/pages/international-marketing-gateway", "kind": "official", "seen": "2025-07-10", "supports": "the program page the table points to"}
@@ -45,7 +45,7 @@ Foreign Trade Administration, Ministry of Economy and Industry
 
 ## When
 
-Dates: on the program's gov.il page.
+No date is on file. The gov.il page that the program's table pointed to answered "page not found" on 30 November 2026. No other page of the program was looked for that day.
 
 ## Dan Launchpad
 
@@ -74,7 +74,7 @@ The Dan Launchpad team knows people there. Program ventures: talk to the team be
 
 ## מתי
 
-מועדים: בדף התוכנית ב-gov.il.
+אין מועד במאגר. הדף ב-gov.il שטבלת התוכנית הפנתה אליו ענה "העמוד לא נמצא" ב-30.11.2026. דף אחר של התוכנית לא חופש באותו יום.
 
 ## דן לאנצ'פד
 
