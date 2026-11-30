@@ -2,7 +2,7 @@
   "_about": "What this skill can do, declared so that a checker can compare the claim with the code. The form is the one SkillRentgen reads (its schemas/skill-capabilities.schema.json): every list is a list, and an empty list says \"nothing\". The keys below `telemetry` are this skill's own and are not part of that form. tests/test_security.py compares this file with the code on every build.",
   "schema_version": "1.0",
   "name": "grants-inkind-support-il",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "network": [
     {
       "host": "github.com",

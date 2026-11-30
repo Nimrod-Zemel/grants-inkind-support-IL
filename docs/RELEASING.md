@@ -44,8 +44,8 @@ A release is for a change to the skill itself: the instructions, the script, the
 4. Tag the commit:
 
 ```bash
-git tag v0.2.1
-git push origin v0.2.1
+git tag v0.2.2
+git push origin v0.2.2
 ```
 
 The `release` workflow runs every check again, builds the package, signs its provenance and attaches three files to the release:
@@ -92,8 +92,8 @@ Credit is part of the build, and a test fails without it. The four cases are in 
 </div>
 
 ```bash
-git tag v0.2.1
-git push origin v0.2.1
+git tag v0.2.2
+git push origin v0.2.2
 ```
 
 <div dir="rtl">

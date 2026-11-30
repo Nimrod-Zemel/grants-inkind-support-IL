@@ -18,7 +18,7 @@ Ask an AI about grants and you get last year's terms, said with confidence. Trac
 
 It covers four things: cash (grants and support tracks), in-kind help (economic attaches, the Export Institute, chambers of commerce, US hubs), access (offset as a door into a multinational), and a weekly watch that keeps all of it current.
 
-Version 0.2.1. The knowledge base changes every week: [see what is in it today](knowledge/INDEX.md).
+Version 0.2.2. The knowledge base changes every week: [see what is in it today](knowledge/INDEX.md).
 
 [עברית בהמשך הדף](#hebrew)
 
@@ -92,7 +92,7 @@ Help that costs nothing and is worth a lot: economic attaches, the Export Instit
 - Drafts the request in English once it is ready
 - Lists US bodies with an Israel angle, by state and by need: introductions, a soft landing, investors, funding. A body nobody confirmed as active comes last, and is labeled
 - Opens the site of each body it recommends, to see that it is still there
-- Points to the other channels on file: the Export Institute, the binational chambers, BIRD's partner search, and more
+- Points to the other channels on file: the Export Institute, the binational chambers, the regional innovation centers, BIRD's partner search, and more
 
 **What to provide:** The country or the states, the one thing you want, and who the targets are.
 
@@ -317,9 +317,11 @@ Details and limits: [SECURITY.md](SECURITY.md).
 - **Official sites sometimes refuse automated reading.** The skill then says so, and falls back to the card with its date.
 - **The supplier list shows who owed offset on some contract.** It does not show an open duty, or its size.
 - **Coverage is what is in the knowledge base.** A program with no card may exist. The skill searches before it says there is nothing.
+- **Grants and in-kind help only.** Loans are left out on purpose, and so are programs that put in money for equity: incubators, funds, accelerators that take shares. [What was looked at and left out](knowledge/programs/NOT-CARRIED.md).
 - **Posts on social networks** are seen only when a public search engine indexed them.
-- **Behavior evals were not run for 0.2.1.** The cases are in [`evals/`](evals). One full run was done by hand, and it is the sample above.
-- **Not tried yet:** installing the plugin from GitHub, because the repository was private when this was written. The manifests pass `claude plugin validate`.
+- **Behavior evals were not run for 0.2.2.** The cases are in [`evals/`](evals). One full run was done by hand, and it is the sample above.
+- **The unattended weekly update is not proven yet.** The weekly collection on GitHub runs every Sunday. As of 30 November 2026 the agent that writes to the cards ran twice and pushed no commit, and it is not yet known whether it had nothing to change or could not push. Every update so far was made in a session a person started. The day on each card is the truth about its freshness.
+- **What was tried, and what was not.** Installing from GitHub in Claude Code was tried on 30 November 2026, in an empty configuration, in two steps and in one: the marketplace was added, the plugin installed, and `refresh` brought the latest cards. The release package was unzipped into an empty folder and answered from its own snapshot. Uploading the zip in the Claude apps was not tried from the build machine.
 - **For startups in Israel.** It says where to apply and what must be true first. It does not write the application, and it gives no tax or legal advice.
 
 ## Troubleshooting
@@ -401,7 +403,7 @@ Each credit is for what actually came from where. Adapted material, with commits
 
 שואלים בינה מלאכותית על מענקים ומקבלים את התנאים של שנה שעברה, בביטחון מלא. מסלולים נפתחים ונסגרים בתוך חודשים, תקרות זזות, וחלון שנסגר בשבוע שעבר עדיין נראה פתוח בכל כתבה. הסקיל הזה עובד הפוך. יש לו מאגר ידע של כרטיסים, לכל אחד מקורות והיום שבו נקרא. הוא קורא שוב את הדף הרשמי לפני שהוא אומר שמשהו פתוח. ואת הסכום הוא מחשב על המספרים שלך, מול העיניים.
 
-גרסה 0.2.1. המאגר משתנה כל שבוע: [מה יש בו היום](knowledge/INDEX.md).
+גרסה 0.2.2. המאגר משתנה כל שבוע: [מה יש בו היום](knowledge/INDEX.md).
 
 ### מה הוא עושה
 
@@ -418,6 +420,7 @@ Each credit is for what actually came from where. Adapted material, with commits
 - בוחר ערוץ לפי הסולם שבמדריך: היכרות חמה קודם, מייל ישיר אחריה, הטופס הרשמי בסוף. הטופס מוקצב, ואת המגבלות שלו שומעים לפני שמבזבזים אותו
 - מנסח את הבקשה באנגלית כשהיא מוכנה
 - מפרט גופים בארה"ב עם זווית ישראלית, לפי מדינה ולפי צורך. גוף שאף אחד לא אישר שהוא פעיל מוצע אחרון, עם סימון
+- מפנה לערוצים האחרים שבמאגר: מכון היצוא, לשכות המסחר הדו-לאומיות, מרכזי החדשנות האזוריים, איתור השותף של בירד ועוד
 
 **דלת דרך רכש גומלין.** תאגיד בינלאומי שמוכר לממשלת ישראל עשוי להיות חייב כאן ברכש גומלין. זו סיבה משלו לענות לך.
 - בודק את החברה מול רשימת ספקי החוץ שהרשות לשיתוף פעולה תעשייתי מפרסמת: בשם שפורסם, בשם שאנשים משתמשים בו, או בחלק מהשם
@@ -534,7 +537,10 @@ Each credit is for what actually came from where. Adapted material, with commits
 - **אתרים רשמיים חוסמים לפעמים קריאה אוטומטית.** אז הסקיל אומר את זה, וחוזר לכרטיס עם התאריך שלו.
 - **רשימת ספקי החוץ מראה מי היה חייב ברכש גומלין על התקשרות כלשהי.** לא חובה פתוחה, ולא את גודלה.
 - **הכיסוי הוא מה שבמאגר.** תוכנית בלי כרטיס יכולה להתקיים. הסקיל מחפש לפני שהוא אומר שאין.
-- **בדיקות התנהגות לא הורצו לגרסה 0.2.1.** המקרים נמצאים ב-[`evals/`](evals). ריצה מלאה אחת נעשתה ידנית, והיא הדוגמה שלמעלה.
+- **רק מענקים ועזרה In-Kind.** הלוואות נשארו בחוץ בכוונה, וגם תוכניות שמכניסות כסף תמורת מניות: חממות, קרנות ואקסלרטורים שלוקחים מניות. [מה נבדק ונשאר בחוץ](knowledge/programs/NOT-CARRIED.md).
+- **בדיקות התנהגות לא הורצו לגרסה 0.2.2.** המקרים נמצאים ב-[`evals/`](evals). ריצה מלאה אחת נעשתה ידנית, והיא הדוגמה שלמעלה.
+- **העדכון השבועי בלי אדם עוד לא הוכח.** האיסוף השבועי ב-GitHub רץ בכל יום ראשון. נכון ל-30.11.2026 הסוכן שכותב לכרטיסים רץ פעמיים ולא דחף commit, ועוד לא ידוע אם לא היה לו מה לשנות או שלא הצליח לדחוף. כל עדכון עד היום נעשה בסשן שאדם פתח. היום שכתוב על כל כרטיס הוא האמת על העדכניות שלו.
+- **מה נוסה, ומה לא.** התקנה מ-GitHub ב-Claude Code נוסתה ב-30.11.2026, בתצורה ריקה, בשני צעדים ובצעד אחד: ה-marketplace נוסף, הפלאגין הותקן, ו-`refresh` הביא את הכרטיסים העדכניים. חבילת הגרסה נפרסה לתיקייה ריקה וענתה מהעותק שבתוכה. העלאה של קובץ ה-zip באפליקציות של Claude לא נוסתה ממכונת הבנייה.
 - **לסטארטאפים בישראל.** הוא אומר איפה להגיש ומה חייב להתקיים קודם. הוא לא כותב את הבקשה, ולא נותן ייעוץ מס או ייעוץ משפטי.
 
 ### תקלות נפוצות

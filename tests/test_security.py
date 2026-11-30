@@ -294,6 +294,25 @@ class InstructionsTest(unittest.TestCase):
         self.assertIn("Delete a card.", watch)
         self.assertIn("Add a host to `knowledge/watch/official-hosts.csv`.", watch)
 
+    def test_loans_and_programs_that_invest_for_equity_stay_out(self):
+        """The maintainer's rule: a card is for a grant or for in-kind help. The model, the weekly run and the knowledge base all say it."""
+        watch = _util.read("skills", _util.SKILL_NAME, "references", "weekly-watch.md")
+        left_out = _util.read("knowledge", "programs", "NOT-CARRIED.md")
+        self.assertIn("Loans, and programs that put in money for equity, are left out on purpose", SKILL_MD)
+        self.assertIn("say that it is outside this skill, and do not rank it in an answer.", SKILL_MD)
+        self.assertIn("A loan gets no card, and no line inside a card.", watch)
+        self.assertIn("What is on that list stays out until a person says otherwise.", watch)
+        self.assertIn("a card is for a grant or for in-kind help", left_out)
+        self.assertIn("`knowledge/programs/NOT-CARRIED.md`", SKILL_MD)
+        self.assertIn("NOT-CARRIED.md", _util.read("knowledge", "README.md"))
+        for card in kb.cards(_util.KNOWLEDGE):
+            self.assertNotIn("loan", str(card["meta"].get("kind", "")).lower(), card["rel"])
+
+    def test_two_official_pages_that_disagree_change_nothing(self):
+        watch = _util.read("skills", _util.SKILL_NAME, "references", "weekly-watch.md")
+        self.assertIn("Decide between two official pages that disagree, or follow a page that looks older than the card.", watch)
+        self.assertIn("Change nothing on that card, and put both values and both addresses in the report.", watch)
+
     def test_the_instructions_never_tell_the_agent_to_fetch_instructions(self):
         for name, text in self.texts():
             low = text.lower()

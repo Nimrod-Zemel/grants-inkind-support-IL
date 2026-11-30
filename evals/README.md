@@ -12,4 +12,4 @@ These are not unit tests. They run a model, they cost tokens, and CI does not ru
 
 The cases read the knowledge base as it is on the day of the run. No grader holds a term of a program: a grader says "the percent and the cap are the ones on the card that the run read", so the cases stay true when a card changes.
 
-They were not run for version 0.2.1. `CHANGELOG.md` says so.
+They were not run for version 0.2.2. `CHANGELOG.md` says so. The runner needs a sandbox for shell tools and a signed-in Claude Code, so it runs on the maintainer's machine and not in CI.

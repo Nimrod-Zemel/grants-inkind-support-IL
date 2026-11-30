@@ -178,6 +178,7 @@ Result: A short digest with links, and a list of what was not opened.
 - A headline is not a source. Find the body's own page.
 - "On the list" is not "owes offset now".
 - A card with lines in `pending_review` was changed automatically. Say so when you rely on such a line.
+- The knowledge base holds grants and in-kind help. Loans, and programs that put in money for equity, are left out on purpose: `knowledge/programs/NOT-CARRIED.md` lists them. Asked about one, say that it is outside this skill, and do not rank it in an answer.
 - A threshold is not rounded. NIS 3,000,001 is above NIS 3,000,000.
 - Official sites sometimes refuse automated reading. Say that the page did not open, and fall back to the card with its date.
 - Do not write the application, and do not give tax or legal advice. Say who does.

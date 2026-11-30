@@ -52,6 +52,7 @@ This run happens in a checkout of the repository, with permission to push. It fo
 ### What you may not do
 
 - Change a number because of a headline, a search result or a secondary report. The body's own page, or no change.
+- Decide between two official pages that disagree, or follow a page that looks older than the card. Change nothing on that card, and put both values and both addresses in the report.
 - Take a look-alike address for the body's own page. A page is the body's own only when its host is on `knowledge/watch/official-hosts.csv`.
 - Add a host to `knowledge/watch/official-hosts.csv`. A new body is a line in the report, and a person adds its host.
 - Set `verified_on` to today for a page you did not read.
@@ -80,6 +81,8 @@ A card you read and found unchanged gets a new `verified_on` and a new `seen` da
 4. `confidence: official`, `verified_on` today, and `pending_review` with one line: the date, "new card", and the page.
 
 Write a card only for something an Israeli startup can apply to or use, from a body whose host is on the list of official hosts, with a page that says how. Anything less is a line in the report, not a card.
+
+A card is for a grant or for in-kind help. A loan gets no card, and no line inside a card. Neither does a program that puts in money for equity: an incubator, a fund, an accelerator that takes shares. Read `knowledge/programs/NOT-CARRIED.md` before you write a new card: it lists what was looked at and left out, and why. What is on that list stays out until a person says otherwise.
 
 ### Check, commit, report
 

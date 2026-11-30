@@ -2,6 +2,37 @@
 
 Versions follow semantic versioning, and they cover the skill: the instructions, the script and the references. The knowledge base is not versioned this way. It changes every week, and every card carries the day it was read.
 
+## [0.2.2] - 2026-11-30
+
+The version prepared for the founders: a rule on what the knowledge base carries, three more questions in the interview, and documents that say what was tried. The script did not change.
+
+### Changed
+
+- **A rule on what the knowledge base carries.** A card is for a grant or for in-kind help. Loans are left out, and so are programs that put in money for equity: incubators, funds, accelerators that take shares. The instructions tell the model to say that such a program is outside the skill and not to rank it. The weekly watch is told to write no card and no line for one. `knowledge/programs/NOT-CARRIED.md` lists what was looked at and left out, with the reason for each.
+- **Three more questions in the interview:** where in Israel the founders live and the company works, whether the technology has a defense use as well as a civilian one, and whether a founder is a new immigrant or a returning resident. The cards added on 30 November 2026 turn on these facts.
+- **Two official pages that disagree.** The maintainer's run changes nothing on that card and reports both values. The rule lived in the scheduled task only, and is now in `references/weekly-watch.md`.
+- `docs/WATCH.md` shows the instruction of the scheduled task as it runs today, and says what to do when a run ends and no commit arrives.
+
+### Added
+
+- Cards read at the bodies' own pages on 30 November 2026: the Tnufa call for startups in the Tkuma region, the international R&D and pilot track of the R&D Fund, MEIMAD, InnoFense of DDR&D, the two R&D tracks of the Ministry of Energy, the Jerusalem Development Authority's procedure for startups, the regional innovation centers, and the Ministry of Aliyah's help for immigrant founders.
+- The cards of the Germany call, the Pilots Fund and the EIC Accelerator were written again from their pages of 2026.
+- Two tests and three mutations for the new rules. 236 tests pass, and the mutation check catches 52 of 52.
+- A behavior case for a founder who asks about a loan. Like the other cases, it was not run.
+- `CONTRIBUTING.md` opens its rules for a card with the rule on what gets one.
+
+### Tried
+
+- Installing from GitHub in Claude Code 2.1.332, in an empty configuration, in two steps and in one: the marketplace was added, the plugin installed, and `refresh` brought the latest cards.
+- The package, unzipped into an empty folder, answers from its own snapshot and then from the refreshed copy.
+
+### Known limits
+
+- Behavior evals were not run for this version. `claude plugin eval` needs a sandbox for shell tools and a signed-in Claude Code, and the build machine had neither.
+- The scheduled agent of the weekly watch ran on 25 and 29 November 2026 and pushed no commit. It is not yet known whether it had nothing to change or could not push.
+- Uploading the zip in the Claude apps was not tried from the build machine.
+- Automatic updates enter without review, and the new cards of 30 November 2026 carry lines in `pending_review` until a person has looked.
+
 ## [0.2.1] - 2026-11-30
 
 One file changes form. Nothing the skill does is different.

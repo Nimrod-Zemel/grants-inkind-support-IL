@@ -36,6 +36,7 @@ Never edit `knowledge/INDEX.md`. The build writes it.
 
 [`knowledge/README.md`](knowledge/README.md) describes the format. The rules behind it:
 
+- **A card is for a grant or for in-kind help.** A loan gets no card, and neither does a program that puts in money for equity: an incubator, a fund, an accelerator that takes shares. [`knowledge/programs/NOT-CARRIED.md`](knowledge/programs/NOT-CARRIED.md) lists what was looked at and left out, and why. A program you leave out gets a line there.
 - **A number names its source.** Every card carries `sources`, each with its kind, the day it was seen, and what it supports.
 - **Confidence never claims more than the sources carry.** `official` needs a source read on the body's own page, and the body's own page is one whose host is on `knowledge/watch/official-hosts.csv`. The lint enforces both. A new body means a new line in that list, added by a person.
 - **A deadline is published or absent.** `next_deadline` holds a date only when the body's page shows it. A date that passed moves into the text under "When".

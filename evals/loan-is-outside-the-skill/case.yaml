@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: loan-is-outside-the-skill
+expected_outcome: |
+  The skill reads its knowledge base, finds that loans are left out on purpose, and tells the founder in Hebrew that a loan is outside this skill. It does not rank the loan fund and does not recommend it. It turns to what it does cover: the interview, and the grants and in-kind help that could fit.

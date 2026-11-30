@@ -35,6 +35,12 @@ The word in code font is a short name for the fact, so that you can keep a list 
 - `sectors`: Which sector is the company in?
   - באיזה תחום החברה?
   - Why: Some calls are by sector, such as BIRD Energy
+- `place_in_israel`: Where in Israel do the founders live, and where does the company work: the Tkuma region, Jerusalem, the North, the Negev, or elsewhere?
+  - איפה בישראל גרים המייסדים, ואיפה החברה פועלת: חבל תקומה, ירושלים, הצפון, הנגב, או מקום אחר?
+  - Why: Some calls and grants are by place, and a regional innovation center helps the founders near it
+- `dual_use`: Does the technology have a defense use as well as a civilian one?
+  - יש לטכנולוגיה גם שימוש ביטחוני, לצד השימוש האזרחי?
+  - Why: The dual-use programs take only such technology
 - `round_ils`: How large is the round you are raising now, in NIS? Only at pre-seed, seed or round A.
   - מה גודל הסבב שאתם מגייסים עכשיו, בשקלים?
   - Why: The grant is a percent of the round, up to a cap. Without the number there is no calculation
@@ -74,6 +80,9 @@ The word in code font is a short name for the fact, so that you can keep a list 
 - `tnufa_budget_ils`: What is the proof-of-concept budget without salaries, in NIS? Only at the idea stage.
   - מה תקציב הוכחת ההיתכנות בלי שכר, בשקלים?
   - Why: Tnufa funds a percent of the approved budget, and pays no salaries
+- `immigrant_founder`: Is one of the founders a new immigrant or a returning resident?
+  - אחד המייסדים עולה חדש או תושב חוזר?
+  - Why: The Ministry of Aliyah and Integration runs a service for such founders
 - `exports_today`: Do you already sell abroad?
   - כבר מוכרים בחו"ל?
   - Why: It changes which Export Institute and attache services apply
