@@ -12,6 +12,7 @@ The version prepared for the founders: a rule on what the knowledge base carries
 - **Three more questions in the interview:** where in Israel the founders live and the company works, whether the technology has a defense use as well as a civilian one, and whether a founder is a new immigrant or a returning resident. The cards added on 30 November 2026 turn on these facts.
 - **Two official pages that disagree.** The maintainer's run changes nothing on that card and reports both values. The rule lived in the scheduled task only, and is now in `references/weekly-watch.md`.
 - `docs/WATCH.md` shows the instruction of the scheduled task as it runs today, and says what to do when a run ends and no commit arrives.
+- **The README is shorter.** The sections on privacy and trust, on limits and on troubleshooting came out of it, in both languages, by the maintainer's decision. `SECURITY.md` says what the skill does on the network and how the knowledge base is held, and the limits of this version are listed below.
 
 ### Added
 

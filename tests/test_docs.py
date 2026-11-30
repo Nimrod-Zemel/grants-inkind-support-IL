@@ -249,8 +249,6 @@ class InstructionsMatchTheScriptTest(unittest.TestCase):
         self.assertIn("in the last %d days" % limit["stale_after_days"], _util.read("skills", _util.SKILL_NAME, "references", "knowledge-base.md"))
         self.assertIn("within 21 days", watch)
         days = limit["stale_after_days"]
-        self.assertIn("read again in %d days" % days, README)
-        self.assertIn("%d \u05d9\u05de\u05d9\u05dd" % days, README)
         self.assertIn("in the last %d days" % days, _util.read("knowledge", "README.md"))
         self.assertIn("nobody read in %d days" % days, _util.read("docs", "WATCH.md"))
         self.assertIn("%d days or more" % days, _util.read("tools", "watch_labels.json").replace("{days}", str(days)))
@@ -365,22 +363,27 @@ class ReadmeTest(unittest.TestCase):
         self.assertEqual(int(0.15 * 4000000), 600000)
         self.assertIn("One run, done by hand on 25 November 2026", README)
 
-    def test_what_the_readme_says_about_privacy_is_what_is_declared(self):
+    def test_what_the_security_document_says_about_privacy_is_what_is_declared(self):
+        """The README has no section on privacy, by the maintainer's decision of 30 November 2026. SECURITY.md is where a reader finds it."""
         declared = json.loads(_util.read("skills", _util.SKILL_NAME, "skill-capabilities.json"))
-        self.assertIn("`%s`" % declared["env_reads"][0], README)
-        self.assertIn("| Other programs | `git`, in `refresh` only |", README)
+        security = _util.read("SECURITY.md")
+        self.assertIn("`%s`" % declared["env_reads"][0], security)
+        self.assertIn("| Does the script start other programs? | One: `git`, in `refresh`, with a fixed command line.", security)
         self.assertEqual(declared["subprocess"], ["git"])
-        self.assertIn("| Hooks, MCP servers, settings | None |", README)
-        self.assertIn("a query names a program, a body or a topic, not your company and not your numbers", README)
+        self.assertIn("| Does it install hooks, MCP servers, agents or settings? | No such file exists in the package |", security)
+        self.assertIn("A search query names a program, a body or a topic.", security)
         for name in ("README.md", "SECURITY.md"):
             text = _util.read(name).lower()
             for phrase in ("offline by default", "network: none", "sends nothing anywhere", "has no network access", "uses no network", "no network access"):
                 self.assertFalse(phrase in text, "%s says %r, and the skill does use the network" % (name, phrase))
 
     def test_what_was_not_done_is_said(self):
-        self.assertIn("**Behavior evals were not run for %s.**" % kb.VERSION, README)
-        self.assertIn("**Updates enter without review.**", README)
-        self.assertIn("Behavior evals were not run for this version.", _util.read("CHANGELOG.md"))
+        """The README has no list of limits, by the maintainer's decision of 30 November 2026. The changelog and the security document say what was not done."""
+        changelog = _util.read("CHANGELOG.md")
+        self.assertIn("Behavior evals were not run for this version.", changelog)
+        self.assertIn("Automatic updates enter without review", changelog)
+        self.assertIn("It writes to the cards by itself, and a model can misread a page.", _util.read("SECURITY.md"))
+        self.assertIn("They were not run for version %s." % kb.VERSION, _util.read("evals", "README.md"))
 
     def test_the_first_line_credits_the_page_structure(self):
         self.assertTrue(README.startswith("<!-- THIRD-PARTY: founder-skills (page structure, rewritten). See THIRD_PARTY_NOTICES.md. -->\n"))

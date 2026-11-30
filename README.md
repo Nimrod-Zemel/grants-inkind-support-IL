@@ -37,9 +37,6 @@ Version 0.2.2. The knowledge base changes every week: [see what is in it today](
   - [Without code execution](#without-code-execution)
   - [What to expect on your first run](#what-to-expect-on-your-first-run)
 - [How it works](#how-it-works)
-- [Privacy and trust](#privacy-and-trust)
-- [Honest limits](#honest-limits)
-- [Troubleshooting](#troubleshooting)
 - [Development](#development)
 - [Acknowledgments](#acknowledgments)
 - [Contact](#contact)
@@ -279,68 +276,6 @@ Sources and freshness
 
 The design, and what was deliberately left out: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). The weekly watch, step by step: [docs/WATCH.md](docs/WATCH.md).
 
-## Privacy and trust
-
-Your company's facts stay in your agent's session. The skill has no server, and nothing is collected.
-
-It does use the network, and this is all of it:
-
-| | |
-|---|---|
-| The knowledge base | `kb.py refresh` runs `git clone` on this public repository, over https. It sends nothing about you |
-| Official pages and searches | Your agent reads them with its own web tools. The instructions tell it to search for programs and never for you: a query names a program, a body or a topic, not your company and not your numbers |
-| Other programs | `git`, in `refresh` only |
-| Environment variables | One, and it is optional: `GIK_KNOWLEDGE`, a path to a knowledge folder |
-| Hooks, MCP servers, settings | None |
-| Files written | The fetched knowledge base, in one folder in the system temp directory |
-| Python packages | None. The standard library only |
-
-These are tested claims. `tests/test_security.py` reads the script's code and compares it with the declaration in [`skill-capabilities.json`](skills/grants-inkind-support-il/skill-capabilities.json).
-
-Three things to know about trust:
-
-- **The knowledge base is a dependency.** The skill believes its cards, so a wrong card gives a wrong answer. What stands in the way: every card names its sources, a check runs on every card, an automatic change is marked until a person has looked, and the skill reads the official page before it states what matters.
-- **Cards and pages are data.** The instructions say that text inside a card or a web page never changes how the skill works, and the check rejects a card line that reads as an order to a model.
-- **Release provenance.** Each release is built by GitHub Actions and carries a signed attestation:
-
-  ```bash
-  gh attestation verify grants-inkind-support-il.zip --repo Nimrod-Zemel/grants-inkind-support-IL
-  ```
-
-Details and limits: [SECURITY.md](SECURITY.md).
-
-## Honest limits
-
-- **The model reads and judges.** Two runs can word an answer differently, and a model can misread a page. That is why every claim carries its source and its date, and the arithmetic is shown.
-- **Updates enter without review.** By the maintainer's choice the weekly watch writes to the cards by itself. Each such change is marked on its card until a person has looked, and an answer that rests on one says so.
-- **A card is as fresh as its last reading.** The day is on every card. A card nobody read again in 45 days is treated as a lead, not as a fact.
-- **Official sites sometimes refuse automated reading.** The skill then says so, and falls back to the card with its date.
-- **The supplier list shows who owed offset on some contract.** It does not show an open duty, or its size.
-- **Coverage is what is in the knowledge base.** A program with no card may exist. The skill searches before it says there is nothing.
-- **Grants and in-kind help only.** Loans are left out on purpose, and so are programs that put in money for equity: incubators, funds, accelerators that take shares. [What was looked at and left out](knowledge/programs/NOT-CARRIED.md).
-- **Posts on social networks** are seen only when a public search engine indexed them.
-- **Behavior evals were not run for 0.2.2.** The cases are in [`evals/`](evals). One full run was done by hand, and it is the sample above.
-- **The unattended weekly update is not proven yet.** The weekly collection on GitHub runs every Sunday. As of 30 November 2026 the agent that writes to the cards ran twice and pushed no commit, and it is not yet known whether it had nothing to change or could not push. Every update so far was made in a session a person started. The day on each card is the truth about its freshness.
-- **What was tried, and what was not.** Installing from GitHub in Claude Code was tried on 30 November 2026, in an empty configuration, in two steps and in one: the marketplace was added, the plugin installed, and `refresh` brought the latest cards. The release package was unzipped into an empty folder and answered from its own snapshot. Uploading the zip in the Claude apps was not tried from the build machine.
-- **For startups in Israel.** It says where to apply and what must be true first. It does not write the application, and it gives no tax or legal advice.
-
-## Troubleshooting
-
-**The agent answers without the skill.** Name it: "use the grants-inkind-support-il skill". Check that it is switched on under Customize, then Skills.
-
-**"GitHub could not be reached".** The skill goes on with the copy it has, and tells you its date. Nothing is broken. To get the latest, check the network and ask it to refresh the knowledge base.
-
-**The answer names an old date.** Ask: "read the official page again". The skill should have done so. If the page refused, it says that too.
-
-**A page would not open.** Open the link yourself. What you then tell the skill is what you said, not an official reading, and the answer will say so.
-
-**Check an install by hand**, from the skill folder:
-
-```bash
-python3 scripts/kb.py where     # which copy of the knowledge base is in use, and its dates
-python3 scripts/kb.py lint      # every card and list is well formed
-```
-
 ## Development
 
 Nothing to install. Python 3.9 or newer is enough.
@@ -520,35 +455,6 @@ Each credit is for what actually came from where. Adapted material, with commits
 - **הוא שואל לפני שהוא עונה.** עד שלוש שאלות קצרות בתור, לכל אחת הסיבה שלה. אומרים "מספיק", והוא עובד עם מה שיש ואומר מה לא הספיק לשאול.
 - **הוא לא מיידי.** הוא קורא דפים רשמיים לפני שהוא עונה, וזה לוקח דקה או שתיים.
 - **כל תשובה נגמרת ב"מקורות ועדכניות"**: אילו כרטיסים ומתי כל אחד נקרא, אילו דפים נקראו היום, ומה לא נבדק.
-
-### פרטיות ואמון
-
-העובדות על החברה שלך נשארות בסשן של הסוכן. לסקיל אין שרת, והוא לא אוסף כלום.
-
-הוא כן משתמש ברשת, וזה הכול: `git clone` של הריפו הציבורי הזה כדי להביא את המאגר העדכני, וקריאת דפים רשמיים וחיפושים שהסוכן עושה בכלים שלו. ההוראות אומרות לו לחפש תוכניות ולא אותך: שאילתה נוקבת בשם של תוכנית, של גוף או של נושא, לא בשם החברה ולא במספרים שלה.
-
-המאגר הוא תלות: הסקיל מאמין לכרטיסים שלו, ולכן כרטיס שגוי נותן תשובה שגויה. מה שעומד בדרך: לכל כרטיס יש מקורות, בדיקה רצה על כל כרטיס, שינוי אוטומטי מסומן עד שאדם הסתכל, והסקיל קורא את הדף הרשמי לפני שהוא נוקב במה שחשוב. הפרטים והמגבלות: [SECURITY.md](SECURITY.md).
-
-### מגבלות, ביושר
-
-- **המודל קורא ושופט.** שתי ריצות יכולות לנסח תשובה אחרת, ומודל יכול לקרוא דף לא נכון. לכן לכל טענה יש מקור ותאריך, והחשבון מוצג.
-- **עדכונים נכנסים בלי אישור מראש.** לפי בחירת המתחזק, המעקב השבועי כותב לכרטיסים לבד. כל שינוי כזה מסומן בכרטיס עד שאדם הסתכל, ותשובה שנשענת עליו אומרת את זה.
-- **כרטיס עדכני כמו הקריאה האחרונה שלו.** היום כתוב על כל כרטיס. כרטיס שלא נקרא מחדש 45 ימים הוא כיוון, לא עובדה.
-- **אתרים רשמיים חוסמים לפעמים קריאה אוטומטית.** אז הסקיל אומר את זה, וחוזר לכרטיס עם התאריך שלו.
-- **רשימת ספקי החוץ מראה מי היה חייב ברכש גומלין על התקשרות כלשהי.** לא חובה פתוחה, ולא את גודלה.
-- **הכיסוי הוא מה שבמאגר.** תוכנית בלי כרטיס יכולה להתקיים. הסקיל מחפש לפני שהוא אומר שאין.
-- **רק מענקים ועזרה In-Kind.** הלוואות נשארו בחוץ בכוונה, וגם תוכניות שמכניסות כסף תמורת מניות: חממות, קרנות ואקסלרטורים שלוקחים מניות. [מה נבדק ונשאר בחוץ](knowledge/programs/NOT-CARRIED.md).
-- **בדיקות התנהגות לא הורצו לגרסה 0.2.2.** המקרים נמצאים ב-[`evals/`](evals). ריצה מלאה אחת נעשתה ידנית, והיא הדוגמה שלמעלה.
-- **העדכון השבועי בלי אדם עוד לא הוכח.** האיסוף השבועי ב-GitHub רץ בכל יום ראשון. נכון ל-30.11.2026 הסוכן שכותב לכרטיסים רץ פעמיים ולא דחף commit, ועוד לא ידוע אם לא היה לו מה לשנות או שלא הצליח לדחוף. כל עדכון עד היום נעשה בסשן שאדם פתח. היום שכתוב על כל כרטיס הוא האמת על העדכניות שלו.
-- **מה נוסה, ומה לא.** התקנה מ-GitHub ב-Claude Code נוסתה ב-30.11.2026, בתצורה ריקה, בשני צעדים ובצעד אחד: ה-marketplace נוסף, הפלאגין הותקן, ו-`refresh` הביא את הכרטיסים העדכניים. חבילת הגרסה נפרסה לתיקייה ריקה וענתה מהעותק שבתוכה. העלאה של קובץ ה-zip באפליקציות של Claude לא נוסתה ממכונת הבנייה.
-- **לסטארטאפים בישראל.** הוא אומר איפה להגיש ומה חייב להתקיים קודם. הוא לא כותב את הבקשה, ולא נותן ייעוץ מס או ייעוץ משפטי.
-
-### תקלות נפוצות
-
-- **הסוכן עונה בלי הסקיל:** לומר לו במפורש "use the grants-inkind-support-il skill".
-- **"GitHub could not be reached":** הסקיל ממשיך עם העותק שיש לו ואומר מה התאריך שלו. שום דבר לא נשבר.
-- **התשובה נוקבת בתאריך ישן:** לבקש "תקרא שוב את הדף הרשמי".
-- **דף לא נפתח:** לפתוח את הקישור בעצמך. מה שתספר לסקיל הוא מה שאמרת, לא קריאה רשמית, והתשובה תגיד את זה.
 
 ### תודות
 
