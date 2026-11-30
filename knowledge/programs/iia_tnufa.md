@@ -7,8 +7,8 @@ body_id: iia
 body_en: "Israel Innovation Authority"
 body_he: "רשות החדשנות"
 kind: grant
-status: open
-next_deadline: 2026-11-30
+status: dates_not_on_file
+next_deadline: null
 stages: ["idea", "pre_seed"]
 markets: ["any"]
 serves: ["cash_rnd"]
@@ -17,10 +17,11 @@ percent: 80
 cap: 200000
 confidence: official
 verified_on: 2026-11-25
-pending_review: ["2026-11-25: status dates_not_on_file -> open, next_deadline null -> 2026-11-30, confidence official_snippet -> official, stages [idea] -> [idea, pre_seed]. The terms were written again from the track page: the thresholds, the cap and the 3 percent royalty are now from the official page, and the budget ceiling of NIS 250,000 and the two-applications rule were added. Read at https://innovationisrael.org.il/programs/מסלול-תנופה-קרן-ההזנק/"]
+pending_review: ["2026-11-25: status dates_not_on_file -> open, next_deadline null -> 2026-11-30, confidence official_snippet -> official, stages [idea] -> [idea, pre_seed]. The terms were written again from the track page: the thresholds, the cap and the 3 percent royalty are now from the official page, and the budget ceiling of NIS 250,000 and the two-applications rule were added. Read at https://innovationisrael.org.il/programs/מסלול-תנופה-קרן-ההזנק/", "2026-11-30: status open -> dates_not_on_file, next_deadline 2026-11-30 -> null. The date passed at 12:00, and at 12:02 the track page still showed 30 November 2026 as the next date and no later one. Only the dates were read that day. Read at https://innovationisrael.org.il/programs/מסלול-תנופה-קרן-ההזנק/"]
 aliases: ["מסלול תנופה", "תוכנית תנופה", "tnufa"]
 sources:
   - {"url": "https://innovationisrael.org.il/programs/מסלול-תנופה-קרן-ההזנק/", "kind": "official", "seen": "2026-11-25", "supports": "who it is for, the rate, the cap and the budget ceiling, what the grant pays for, the thresholds for a company, the two-applications rule, the 3 percent royalty, the prior-art service, the submission date"}
+  - {"url": "https://innovationisrael.org.il/programs/מסלול-תנופה-קרן-ההזנק/", "kind": "official", "seen": "2026-11-30", "supports": "the submission dates only, read at 12:02: no date after 30 November 2026"}
   - {"url": "", "kind": "maintainer", "seen": "2025-07-10", "supports": "the back-plan", "ref": "Dan Launchpad grants table (the program's internal Notion table)"}
 ---
 # Tnufa (ideation), Startup Fund
@@ -50,7 +51,7 @@ Israel Innovation Authority
 
 ## When
 
-Applications go to the committee on fixed dates. The date on the track page: 30 November 2026.
+Applications go to the committee on fixed dates. The last date on the track page was 30 November 2026 at 12:00, and it passed. Read at 12:02 that day, the page showed no later date. Applications filed between 9 November and 30 November 2026 are expected to be answered in mid-February 2027. The next date will appear on the track page.
 
 ## Back-plan
 
@@ -87,7 +88,7 @@ Applications go to the committee on fixed dates. The date on the track page: 30 
 
 ## מתי
 
-הבקשות עולות לוועדה במועדים קבועים. המועד שבדף המסלול: 30.11.2026.
+הבקשות עולות לוועדה במועדים קבועים. המועד האחרון שבדף המסלול היה 30.11.2026 בשעה 12:00, והוא עבר. בקריאה של 12:02 באותו יום לא היה בדף מועד מאוחר יותר. בקשות שהוגשו בין 9.11.2026 ל-30.11.2026 צפויות לקבל תשובה באמצע פברואר 2027. המועד הבא יופיע בדף המסלול.
 
 ## לוח הכנה
 

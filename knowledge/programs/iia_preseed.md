@@ -7,8 +7,8 @@ body_id: iia
 body_en: "Israel Innovation Authority"
 body_he: "רשות החדשנות"
 kind: matching_grant
-status: open
-next_deadline: 2026-11-30
+status: dates_not_on_file
+next_deadline: null
 stages: ["pre_seed"]
 markets: ["any"]
 serves: ["cash_rnd"]
@@ -17,11 +17,12 @@ percent: 60
 cap: 2000000
 confidence: official
 verified_on: 2026-11-25
-pending_review: ["2026-11-25: status dates_not_on_file -> open, next_deadline null -> 2026-11-30, confidence official_snippet -> official. The terms were written again from the track page: raised up to NIS 3M and the 15 percent memorandum are now from the official page, the R&D share is 75 percent, the round ceiling is NIS 6M, the preferred caps are NIS 2.2M and NIS 2.4M. The line about a standard round of NIS 2.5M was removed: the page does not say it. Read at https://innovationisrael.org.il/programs/preseed/"]
+pending_review: ["2026-11-25: status dates_not_on_file -> open, next_deadline null -> 2026-11-30, confidence official_snippet -> official. The terms were written again from the track page: raised up to NIS 3M and the 15 percent memorandum are now from the official page, the R&D share is 75 percent, the round ceiling is NIS 6M, the preferred caps are NIS 2.2M and NIS 2.4M. The line about a standard round of NIS 2.5M was removed: the page does not say it. Read at https://innovationisrael.org.il/programs/preseed/", "2026-11-30: status open -> dates_not_on_file, next_deadline 2026-11-30 -> null. The date passed at 12:00, and at 12:02 the track page still showed 30 November 2026 as the next date and no later one. Only the dates were read that day. Read at https://innovationisrael.org.il/programs/preseed/"]
 aliases: ["מסלול pre-seed", "pre-seed track", "קרן ההזנק", "קרן הזנק", "innovation authority startup fund", "innovation authority's startup fund"]
 sources:
   - {"url": "https://innovationisrael.org.il/programs/preseed/", "kind": "official", "seen": "2026-11-25", "supports": "the rate and the caps, the thresholds, the round ceiling, the R&D share, the memorandum of understanding, royalties, the preferred-company terms, the submission dates"}
   - {"url": "https://innovationisrael.org.il/en/programs/startup-fund", "kind": "official", "seen": "2026-11-25", "supports": "the English page of the fund, which still shows the terms from before 15 July 2026: a NIS 1.5M cap, raised up to NIS 1.5M, a round of up to NIS 4.5M"}
+  - {"url": "https://innovationisrael.org.il/programs/preseed/", "kind": "official", "seen": "2026-11-30", "supports": "the submission dates only, read at 12:02: no date after 30 November 2026"}
   - {"url": "", "kind": "maintainer", "seen": "2025-07-10", "supports": "the back-plan, and the one line marked as the program's own table", "ref": "Dan Launchpad grants table (the program's internal Notion table)"}
 ---
 # Pre-Seed track, Startup Fund
@@ -55,7 +56,7 @@ Israel Innovation Authority
 
 ## When
 
-Applications go to the committee on fixed dates. The date on the track page: 30 November 2026 at 12:00. Applications filed between 9 November and 30 November 2026 are expected to be answered in mid-February 2027. More dates are published on the track page from time to time.
+Applications go to the committee on fixed dates. The last date on the track page was 30 November 2026 at 12:00, and it passed. Read at 12:02 that day, the page showed no later date. Applications filed between 9 November and 30 November 2026 are expected to be answered in mid-February 2027. The page says that more dates will be published from time to time: the next one will appear there.
 
 ## Back-plan
 
@@ -97,7 +98,7 @@ Applications go to the committee on fixed dates. The date on the track page: 30 
 
 ## מתי
 
-הבקשות עולות לוועדה במועדים קבועים. המועד שבדף המסלול: 30.11.2026 בשעה 12:00. בקשות שמוגשות בין 9.11.2026 ל-30.11.2026 צפויות לקבל תשובה באמצע פברואר 2027. מועדים נוספים מתפרסמים בדף המסלול מעת לעת.
+הבקשות עולות לוועדה במועדים קבועים. המועד האחרון שבדף המסלול היה 30.11.2026 בשעה 12:00, והוא עבר. בקריאה של 12:02 באותו יום לא היה בדף מועד מאוחר יותר. בקשות שהוגשו בין 9.11.2026 ל-30.11.2026 צפויות לקבל תשובה באמצע פברואר 2027. בדף כתוב שמועדים נוספים יתפרסמו מעת לעת: המועד הבא יופיע שם.
 
 ## לוח הכנה
 
