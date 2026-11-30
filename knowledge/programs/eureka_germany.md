@@ -23,7 +23,7 @@ sources:
   - {"url": "https://www.eurekanetwork.org/?p=2485", "kind": "official", "seen": "2026-11-30", "supports": "the 2026 call: the dates, who can apply on each side, the rates on each side, the 70 percent rule, the consortium agreement, how to apply"}
   - {"url": "https://innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2026/", "kind": "official", "seen": "2026-11-30", "supports": "Germany inside the Authority's 2026 call for international cooperation, with the same deadline"}
   - {"url": "https://eurekanetwork.org/opencalls/network-projects-germany-israel-2025", "kind": "official", "seen": "2025-07-17", "supports": "the 2025 call page the table points to"}
-  - {"url": "", "kind": "maintainer", "seen": "2025-07-17", "supports": "the 2025 terms: 60 percent up to NIS 5M, the size test, the TRL range, projects of up to 3 years", "ref": "Dan Launchpad grants table (the program's internal Notion table)"}
+  - {"url": "", "kind": "maintainer", "seen": "2025-07-17", "supports": "the 2025 terms: 60 percent up to NIS 5M, the TRL range, projects of up to 3 years. The size test, confirmed by the maintainer on 30 November 2026 for the whole R&D Fund", "ref": "Dan Launchpad grants table (the program's internal Notion table)"}
 ---
 
 # Germany and Israel call for projects (Eureka)
@@ -42,7 +42,7 @@ Israel Innovation Authority
 - At least one Israeli company and one German commercial company. Research institutes and universities can join as more partners or as subcontractors.
 - The Israeli side: a company that does R&D, with a product that has real potential for export sales.
 - The German side: companies with up to 1,000 employees.
-- A size test from the program's 2025 table: raised more than NIS 50M, or revenue above NIS 30M in the last fiscal year. The 2026 call page does not repeat it.
+- The size test of the R&D Fund: raised more than NIS 50M, or revenue above NIS 30M in the last fiscal year. The 2026 call page does not repeat it. It rests on the program's 2025 table and on the maintainer's confirmation of 30 November 2026.
 - TRL 2 to 5, where 5 is the level reached by the end of the project (the 2025 table).
 
 ## Good to know
@@ -75,7 +75,7 @@ One call a year so far. The 2026 call ran from 21 May 2026 to 21 July 2026 at 12
 - חברה ישראלית אחת לפחות וחברה מסחרית גרמנית אחת לפחות. מכוני מחקר ואוניברסיטאות יכולים להצטרף כשותפים נוספים או כקבלני משנה.
 - בצד הישראלי: חברה שמבצעת מו"פ, עם מוצר שיש לו פוטנציאל ממשי למכירות יצוא.
 - בצד הגרמני: חברות של עד 1,000 עובדים.
-- מבחן גודל מטבלת התוכנית של 2025: גיוס של יותר מ-50 מיליון ש"ח, או הכנסות של יותר מ-30 מיליון ש"ח בשנה האחרונה. דף הקול הקורא של 2026 לא חוזר עליו.
+- מבחן הגודל של קרן המו"פ: גיוס של יותר מ-50 מיליון ש"ח, או הכנסות של יותר מ-30 מיליון ש"ח בשנה האחרונה. דף הקול הקורא של 2026 לא חוזר עליו. הוא נשען על טבלת התוכנית של 2025 ועל אישור המתחזק מ-30.11.2026.
 - רמת מוכנות TRL 2 עד 5, כש-5 הוא הרף בסוף הפרויקט (טבלת 2025).
 
 ## טוב לדעת

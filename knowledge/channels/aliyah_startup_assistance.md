@@ -24,7 +24,6 @@ sources:
 - A business plan in the startup track, at a subsidized cost
 - Business advice and mentoring
 - A course on setting up and running a startup company. Places are limited
-- Loans on preferred terms
 - Tax advice for immigrants and returning residents
 
 ## Cost
@@ -51,7 +50,6 @@ Call the Ministry's startup hotline, listed on the service page. It answers in H
 - תוכנית עסקית במסלול סטארט-אפ, בעלות מסובסדת
 - ייעוץ וליווי עסקי
 - קורס הקמה וניהול של חברת סטארט-אפ. מספר המקומות מוגבל
-- הלוואות בתנאים מועדפים
 - ייעוץ במיסוי לעולים ולתושבים חוזרים
 
 ## עלות

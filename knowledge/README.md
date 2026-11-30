@@ -18,6 +18,10 @@ Browse it: [INDEX.md](INDEX.md) lists every card with its status and its next de
 | [`watch/`](watch) | What the weekly watch searches, which sites it reads, and its settings |
 | [`templates/`](templates) | An empty card to copy |
 
+### What is not here
+
+A card is for a grant or for in-kind help. Loans are left out, and so are programs that put in money for equity: incubators, funds, accelerators that take shares. That is the maintainer's choice, and [`programs/NOT-CARRIED.md`](programs/NOT-CARRIED.md) lists what was looked at and left out, with the reason for each.
+
 ## A card
 
 A card is a Markdown file. The top part, between the two `---` lines, holds the facts a program can sort by. The rest is for reading, in English and then in Hebrew.
@@ -99,6 +103,7 @@ A card describes a program. It does not instruct whoever reads it. A model that 
 המאגר הוא הנכס. הסקיל הוא שיטה לקרוא אותו, והעובדות לא יושבות בסקיל. הן כאן, כל אחת עם מקור ועם היום שבו נקראה, והן משתנות כל שבוע.
 
 - **כרטיס** הוא קובץ Markdown. החלק העליון מחזיק את העובדות שאפשר למיין לפיהן, והשאר לקריאה, באנגלית ואחר כך בעברית.
+- **מה לא כאן.** כרטיס הוא למענק או לעזרה In-Kind. הלוואות נשארו בחוץ, וגם תוכניות שמכניסות כסף תמורת מניות: חממות, קרנות ואקסלרטורים שלוקחים מניות. זו בחירה של המתחזק, והקובץ [`programs/NOT-CARRIED.md`](programs/NOT-CARRIED.md) מפרט מה נבדק ונשאר בחוץ, ולמה.
 - **כל שבוע, לבד.** המעקב השבועי קורא מחדש את הכרטיסים שנקראו לפני הכי הרבה זמן ואת אלה שהמועד שלהם קרוב, סורק את הרשת, וכותב לכרטיסים את מה שמצא. קודם הוא קורא את הדף הרשמי. הוא לא משנה מספר לפי כותרת.
 - **רואים בדיעבד.** כל שינוי אוטומטי מוסיף שורה ל-`pending_review` בכרטיס: תאריך, מה השתנה, ואיפה זה נקרא. אחרי שהסתכלת, מוחקים את השורות.
 - **ידנית.** עורכים את הקובץ ב-GitHub, ומריצים `python3 tools/build.py`. כרטיס שלא עובר את הבדיקה לא נכנס.
