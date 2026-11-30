@@ -367,9 +367,9 @@ class ReadmeTest(unittest.TestCase):
 
     def test_what_the_readme_says_about_privacy_is_what_is_declared(self):
         declared = json.loads(_util.read("skills", _util.SKILL_NAME, "skill-capabilities.json"))
-        self.assertIn("`%s`" % declared["env_reads"]["names"][0], README)
+        self.assertIn("`%s`" % declared["env_reads"][0], README)
         self.assertIn("| Other programs | `git`, in `refresh` only |", README)
-        self.assertEqual(declared["subprocess"]["programs"], ["git"])
+        self.assertEqual(declared["subprocess"], ["git"])
         self.assertIn("| Hooks, MCP servers, settings | None |", README)
         self.assertIn("a query names a program, a body or a topic, not your company and not your numbers", README)
         for name in ("README.md", "SECURITY.md"):

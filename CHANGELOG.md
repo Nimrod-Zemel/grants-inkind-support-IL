@@ -2,6 +2,19 @@
 
 Versions follow semantic versioning, and they cover the skill: the instructions, the script and the references. The knowledge base is not versioned this way. It changes every week, and every card carries the day it was read.
 
+## [0.2.1] - 2026-11-30
+
+One file changes form. Nothing the skill does is different.
+
+### Changed
+
+- **`skill-capabilities.json` is now in the form SkillRentgen reads.** That checker settled on one form for the file: `schema_version` and `name` are there, every list is a list, and an empty list says "nothing". This file was written to an earlier draft, with objects and `false` where lists belong. SkillRentgen read it as far as it could and said so in its report, as a note. The facts in the file are the same: one program (`git`), one variable (`GIK_KNOWLEDGE`), two places where files are written, one server the code contacts, and the servers the instructions name. The explanations moved into a `notes` key, and each server now says whether the code or the instructions reach it.
+- `tests/test_security.py` reads the new form, and one new test checks the form itself.
+
+### Known limits
+
+- Behavior evals were not run for this version either.
+
 ## [0.2.0] - 2026-11-25
 
 A rebuild. The facts moved out of the skill into a knowledge base that is updated every week, the judging moved from code to the model with rules about sources, and code kept the jobs that are the same every time.

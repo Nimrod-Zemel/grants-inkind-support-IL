@@ -36,7 +36,7 @@ import subprocess
 import sys
 import tempfile
 
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 REPO_URL = "https://github.com/Nimrod-Zemel/grants-inkind-support-IL"
 SKILL_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(tempfile.gettempdir(), "grants-inkind-support-il-kb")

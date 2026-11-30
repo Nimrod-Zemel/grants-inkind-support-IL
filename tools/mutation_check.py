@@ -86,7 +86,7 @@ MUTATIONS = [
     ("the rule that keeps the founder out of a search is dropped", S + "SKILL.md", "It never carries the company's name, its numbers, or anything else the founder told you.", "It may carry what the founder told you."),
     ("the weekly run may add an official host", S + "references/weekly-watch.md", "- Add a host to `knowledge/watch/official-hosts.csv`. A new body is a line in the report, and a person adds its host.\n", ""),
     ("an unrestricted shell is granted", S + "skill-capabilities.json", '"allowed_tools": "Bash(python3:*) Bash(python:*) Read Write WebSearch WebFetch"', '"allowed_tools": "Bash Bash(python3:*) Bash(python:*) Read Write WebSearch WebFetch"'),
-    ("a second version number", ".claude-plugin/plugin.json", '"version": "0.2.0"', '"version": "0.2.1"'),
+    ("a second version number", ".claude-plugin/plugin.json", '"version": "0.2.1"', '"version": "0.2.2"'),
 ]
 
 

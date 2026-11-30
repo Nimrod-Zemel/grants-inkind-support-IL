@@ -102,19 +102,17 @@ class CodeTest(unittest.TestCase):
 
     def test_one_program_is_run_and_only_while_refreshing(self):
         self.assertEqual(set(self.report["runs"]), {("refresh", "git")})
-        self.assertEqual(DECLARED["subprocess"]["programs"], ["git"])
-        self.assertTrue(DECLARED["subprocess"]["value"])
+        self.assertEqual(DECLARED["subprocess"], ["git"])
 
     def test_the_only_address_in_the_code_is_the_repository(self):
         self.assertEqual(self.report["urls"], [kb.REPO_URL])
-        self.assertEqual([URL.findall(kb.REPO_URL)[0].split("/")[2]], DECLARED["network"]["hosts_contacted_by_code"])
-        self.assertTrue(DECLARED["network"]["code"])
+        self.assertEqual([URL.findall(kb.REPO_URL)[0].split("/")[2]], [item["host"] for item in DECLARED["network"] if item["by"] == "code"])
 
     def test_files_are_written_in_two_places_and_both_are_declared(self):
-        self.assertEqual(sorted("scripts/kb.py in %s()" % name for name in self.report["writes"]), DECLARED["writes_outside_skill_dir"]["sites"])
+        self.assertEqual(sorted("scripts/kb.py in %s()" % name for name in self.report["writes"]), DECLARED["writes_outside_skill_dir"])
 
     def test_one_environment_variable_is_read_by_name(self):
-        self.assertEqual(sorted(self.report["env"]), DECLARED["env_reads"]["names"])
+        self.assertEqual(sorted(self.report["env"]), DECLARED["env_reads"])
         self.assertEqual(SOURCE.count("os.environ"), 2, "one read of GIK_KNOWLEDGE, and one copy handed to git")
         self.assertIn('quiet = dict(os.environ, GIT_TERMINAL_PROMPT="0")', SOURCE)
 
@@ -191,11 +189,26 @@ class DeclarationTest(unittest.TestCase):
             self.assertIn(key, DECLARED)
 
     def test_what_it_says_it_does_not_do(self):
-        for key in ("hooks", "mcp_servers", "monitors", "bin", "modules", "runtime_installs", "reads_stdin", "paid_services", "telemetry"):
-            self.assertIs(DECLARED[key], False, key)
+        for key in ("hooks", "mcp_servers", "monitors", "bin", "modules", "runtime_installs", "paid_services"):
+            self.assertEqual(DECLARED[key], [], key)
+        self.assertIs(DECLARED["reads_stdin"], False)
+        self.assertEqual(DECLARED["telemetry"], "none")
+
+    def test_the_declaration_has_the_form_a_checker_reads(self):
+        """The form of SkillRentgen's schema: two fixed fields, and every list a list.
+        A checker reads another form only as far as it can, and says so in its report."""
+        self.assertEqual(DECLARED["schema_version"], "1.0")
+        for key in ("network", "hooks", "mcp_servers", "monitors", "bin", "modules", "writes_outside_skill_dir",
+                    "env_reads", "subprocess", "runtime_installs", "paid_services"):
+            self.assertIsInstance(DECLARED[key], list, key)
+            self.assertTrue(all(isinstance(item, (str, dict)) for item in DECLARED[key]), key)
+        for item in DECLARED["network"]:
+            self.assertTrue(item["host"] and item["purpose"] and item["by"] in ("code", "instructions"), item)
+        self.assertIsInstance(DECLARED["telemetry"], str)
+        self.assertEqual(sorted(DECLARED["notes"]), ["env_reads", "network", "subprocess", "writes_outside_skill_dir"])
 
     def test_the_declaration_names_the_skill_and_its_version(self):
-        self.assertEqual((DECLARED["skill"], DECLARED["version"]), (_util.SKILL_NAME, kb.VERSION))
+        self.assertEqual((DECLARED["name"], DECLARED["version"]), (_util.SKILL_NAME, kb.VERSION))
 
     def test_the_tools_the_agent_may_use_are_the_declared_ones(self):
         line = [row for row in SKILL_MD.split("\n") if row.startswith("allowed-tools: ")][0]
@@ -205,14 +218,13 @@ class DeclarationTest(unittest.TestCase):
             self.assertNotIn(tool, DECLARED["allowed_tools"], "the skill asks for no more than it needs")
         self.assertNotIn("Bash", DECLARED["allowed_tools"].split(), "a bare Bash grant would approve every shell command for a skill that reads untrusted pages")
         # Write is declared because something is written: the refreshed copy by the script, and cards by the maintainer's run.
-        self.assertTrue(DECLARED["writes_outside_skill_dir"]["value"])
+        self.assertTrue(DECLARED["writes_outside_skill_dir"])
         self.assertIn("edit the cards", SKILL_MD)
 
     def test_the_network_the_instructions_ask_for_is_declared(self):
         """The instructions tell the agent to read the web. Saying "no network" would be a broken promise."""
-        self.assertTrue(DECLARED["network"]["instructions"])
         hosts = sorted(set(url.split("/")[2] for url in URL.findall(SKILL_MD)))
-        self.assertEqual(DECLARED["network"]["hosts_named_in_instructions"], hosts)
+        self.assertEqual([item["host"] for item in DECLARED["network"] if item["by"] == "instructions"], hosts)
         self.assertTrue(DECLARED["untrusted_content"]["value"])
 
 

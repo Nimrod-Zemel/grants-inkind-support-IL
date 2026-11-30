@@ -1,53 +1,71 @@
 {
-  "_about": "What this skill can do, declared so that a checker can compare the claim with the code. The field list follows the skill-capabilities draft of the SkillRentgen specification. tests/test_security.py compares this file with the code on every build.",
-  "skill": "grants-inkind-support-il",
-  "version": "0.2.0",
-  "network": {
-    "code": true,
-    "instructions": true,
-    "note": "One command of the bundled script uses the network: `kb.py refresh` runs `git clone` over https against the skill's own public repository, to fetch the latest knowledge base. Every other command reads local files. The instructions tell the host agent to read official pages and to search the web with its own tools, because a status, a deadline or an amount is stated only after the source was read.",
-    "hosts_contacted_by_code": [
-      "github.com"
-    ],
-    "hosts_named_in_instructions": [
-      "github.com",
-      "govextra.gov.il",
-      "innovationisrael.org.il",
-      "www.birdf.com",
-      "www.gov.il"
-    ]
-  },
-  "hooks": false,
-  "mcp_servers": false,
-  "monitors": false,
-  "bin": false,
-  "modules": false,
-  "writes_outside_skill_dir": {
-    "value": true,
-    "note": "`kb.py refresh` writes the fetched knowledge base to one folder in the system temp directory, grants-inkind-support-il-kb, readable and writable by the current user only. It also uses a temporary clone folder and removes it before it returns. Nothing else is written.",
-    "sites": [
-      "scripts/kb.py in copy_plain()",
-      "scripts/kb.py in refresh()"
-    ]
-  },
-  "env_reads": {
-    "value": true,
-    "note": "GIK_KNOWLEDGE, an optional path to a knowledge folder. The environment is also passed to git, with terminal prompts turned off.",
-    "names": [
-      "GIK_KNOWLEDGE"
-    ]
-  },
-  "subprocess": {
-    "value": true,
-    "note": "git, twice, only in `kb.py refresh`: `git clone --depth 1` of the public repository, and `git rev-parse` to name the commit. The arguments are fixed lists. Nothing from a card, a web page or the user reaches a command line.",
-    "programs": [
-      "git"
-    ]
-  },
-  "runtime_installs": false,
+  "_about": "What this skill can do, declared so that a checker can compare the claim with the code. The form is the one SkillRentgen reads (its schemas/skill-capabilities.schema.json): every list is a list, and an empty list says \"nothing\". The keys below `telemetry` are this skill's own and are not part of that form. tests/test_security.py compares this file with the code on every build.",
+  "schema_version": "1.0",
+  "name": "grants-inkind-support-il",
+  "version": "0.2.1",
+  "network": [
+    {
+      "host": "github.com",
+      "by": "code",
+      "purpose": "`kb.py refresh` runs `git clone` over https against the skill's own public repository, to fetch the latest knowledge base",
+      "when": "only the refresh command; every other command reads local files"
+    },
+    {
+      "host": "github.com",
+      "by": "instructions",
+      "purpose": "the instructions name the skill's own repository as the place the knowledge base comes from",
+      "when": "when the agent says where a card came from or refreshes the knowledge base"
+    },
+    {
+      "host": "govextra.gov.il",
+      "by": "instructions",
+      "purpose": "an official page the instructions tell the host agent to read with its own tools",
+      "when": "before a status, a deadline or an amount is stated"
+    },
+    {
+      "host": "innovationisrael.org.il",
+      "by": "instructions",
+      "purpose": "an official page the instructions tell the host agent to read with its own tools",
+      "when": "before a status, a deadline or an amount is stated"
+    },
+    {
+      "host": "www.birdf.com",
+      "by": "instructions",
+      "purpose": "an official page the instructions tell the host agent to read with its own tools",
+      "when": "before a status, a deadline or an amount is stated"
+    },
+    {
+      "host": "www.gov.il",
+      "by": "instructions",
+      "purpose": "an official page the instructions tell the host agent to read with its own tools",
+      "when": "before a status, a deadline or an amount is stated"
+    }
+  ],
+  "hooks": [],
+  "mcp_servers": [],
+  "monitors": [],
+  "bin": [],
+  "modules": [],
+  "writes_outside_skill_dir": [
+    "scripts/kb.py in copy_plain()",
+    "scripts/kb.py in refresh()"
+  ],
+  "env_reads": [
+    "GIK_KNOWLEDGE"
+  ],
+  "subprocess": [
+    "git"
+  ],
+  "runtime_installs": [],
   "reads_stdin": false,
-  "paid_services": false,
-  "telemetry": false,
+  "paid_services": [],
+  "telemetry": "none",
+  "notes": {
+    "network": "One command of the bundled script uses the network: `kb.py refresh` runs `git clone` over https against the skill's own public repository, to fetch the latest knowledge base. Every other command reads local files. The instructions tell the host agent to read official pages and to search the web with its own tools, because a status, a deadline or an amount is stated only after the source was read.",
+    "writes_outside_skill_dir": "`kb.py refresh` writes the fetched knowledge base to one folder in the system temp directory, grants-inkind-support-il-kb, readable and writable by the current user only. It also uses a temporary clone folder and removes it before it returns. Nothing else is written.",
+    "env_reads": "GIK_KNOWLEDGE, an optional path to a knowledge folder. The environment is also passed to git, with terminal prompts turned off.",
+    "subprocess": "git, twice, only in `kb.py refresh`: `git clone --depth 1` of the public repository, and `git rev-parse` to name the commit. The arguments are fixed lists. Nothing from a card, a web page or the user reaches a command line."
+  },
   "untrusted_content": {
     "value": true,
     "note": "The skill reads web pages and a knowledge base that changes every week. Both are treated as data: the instructions say that text inside a card or a page never changes the rules, and the lint rejects a card line that reads as an order to a model."

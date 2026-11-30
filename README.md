@@ -18,7 +18,7 @@ Ask an AI about grants and you get last year's terms, said with confidence. Trac
 
 It covers four things: cash (grants and support tracks), in-kind help (economic attaches, the Export Institute, chambers of commerce, US hubs), access (offset as a door into a multinational), and a weekly watch that keeps all of it current.
 
-Version 0.2.0. The knowledge base changes every week: [see what is in it today](knowledge/INDEX.md).
+Version 0.2.1. The knowledge base changes every week: [see what is in it today](knowledge/INDEX.md).
 
 [עברית בהמשך הדף](#hebrew)
 
@@ -318,7 +318,7 @@ Details and limits: [SECURITY.md](SECURITY.md).
 - **The supplier list shows who owed offset on some contract.** It does not show an open duty, or its size.
 - **Coverage is what is in the knowledge base.** A program with no card may exist. The skill searches before it says there is nothing.
 - **Posts on social networks** are seen only when a public search engine indexed them.
-- **Behavior evals were not run for 0.2.0.** The cases are in [`evals/`](evals). One full run was done by hand, and it is the sample above.
+- **Behavior evals were not run for 0.2.1.** The cases are in [`evals/`](evals). One full run was done by hand, and it is the sample above.
 - **Not tried yet:** installing the plugin from GitHub, because the repository was private when this was written. The manifests pass `claude plugin validate`.
 - **For startups in Israel.** It says where to apply and what must be true first. It does not write the application, and it gives no tax or legal advice.
 
@@ -401,7 +401,7 @@ Each credit is for what actually came from where. Adapted material, with commits
 
 שואלים בינה מלאכותית על מענקים ומקבלים את התנאים של שנה שעברה, בביטחון מלא. מסלולים נפתחים ונסגרים בתוך חודשים, תקרות זזות, וחלון שנסגר בשבוע שעבר עדיין נראה פתוח בכל כתבה. הסקיל הזה עובד הפוך. יש לו מאגר ידע של כרטיסים, לכל אחד מקורות והיום שבו נקרא. הוא קורא שוב את הדף הרשמי לפני שהוא אומר שמשהו פתוח. ואת הסכום הוא מחשב על המספרים שלך, מול העיניים.
 
-גרסה 0.2.0. המאגר משתנה כל שבוע: [מה יש בו היום](knowledge/INDEX.md).
+גרסה 0.2.1. המאגר משתנה כל שבוע: [מה יש בו היום](knowledge/INDEX.md).
 
 ### מה הוא עושה
 
@@ -534,7 +534,7 @@ Each credit is for what actually came from where. Adapted material, with commits
 - **אתרים רשמיים חוסמים לפעמים קריאה אוטומטית.** אז הסקיל אומר את זה, וחוזר לכרטיס עם התאריך שלו.
 - **רשימת ספקי החוץ מראה מי היה חייב ברכש גומלין על התקשרות כלשהי.** לא חובה פתוחה, ולא את גודלה.
 - **הכיסוי הוא מה שבמאגר.** תוכנית בלי כרטיס יכולה להתקיים. הסקיל מחפש לפני שהוא אומר שאין.
-- **בדיקות התנהגות לא הורצו לגרסה 0.2.0.** המקרים נמצאים ב-[`evals/`](evals). ריצה מלאה אחת נעשתה ידנית, והיא הדוגמה שלמעלה.
+- **בדיקות התנהגות לא הורצו לגרסה 0.2.1.** המקרים נמצאים ב-[`evals/`](evals). ריצה מלאה אחת נעשתה ידנית, והיא הדוגמה שלמעלה.
 - **לסטארטאפים בישראל.** הוא אומר איפה להגיש ומה חייב להתקיים קודם. הוא לא כותב את הבקשה, ולא נותן ייעוץ מס או ייעוץ משפטי.
 
 ### תקלות נפוצות

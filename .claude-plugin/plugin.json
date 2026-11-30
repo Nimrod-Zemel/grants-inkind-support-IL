@@ -1,7 +1,7 @@
 {
   "name": "grants-inkind-support-il",
   "displayName": "Grants and In-Kind Money",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Non-dilutive money and in-kind doors for Israeli startups: grants, economic attaches, US hubs, offset as a door into multinationals, and a weekly watch. Works from a knowledge base that is updated every week, and reads the official page before it states a status, a deadline or an amount.",
   "author": {
     "name": "Nimrod Zemel",
