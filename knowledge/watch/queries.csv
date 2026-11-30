@@ -49,3 +49,11 @@ ws_en_equity_free,web,en,equity-free accelerator Israeli startups applications o
 ws_en_binational,web,en,Israel binational R&D fund open call
 ws_en_eic,web,en,EIC Accelerator Israel eligibility cut-off dates
 ws_en_states,web,en,US state Israel innovation partnership grant program startups
+he_energy_rnd,news,he,"""משרד האנרגיה"" ""קול קורא"" מו""פ OR הזנק OR ""חלוץ והדגמה"""
+he_dual_use,news,he,"מפא""ת OR מימ""ד OR INNOFENSE סטארטאפים ""קול קורא"" OR אתגר OR מחזור"
+he_tkuma_startups,news,he,"""חבל תקומה"" סטארטאפים OR ""חברות הזנק"" OR הייטק מענק OR ""קול קורא"""
+he_innovation_centers,news,he,"""מרכז חדשנות"" OR ""מרכזי חדשנות"" ""רשות החדשנות"" פריפריה OR נגב OR גליל"
+he_pilots_fund,news,he,"""קרן הפיילוטים"" OR ""תוכניות הרצה"" ""רשות החדשנות"" ""קול קורא"""
+he_jerusalem_hitech,news,he,"""הרשות לפיתוח ירושלים"" הייטק OR סטארטאפים OR ""חברות הזנק"" מענק OR נוהל"
+en_hub71,news,en,"""Hub71"" cohort OR incentive OR ""applications open"""
+en_international_rnd,news,en,"""Israel Innovation Authority"" bilateral OR international ""call for proposals"" R&D OR pilots"
